@@ -1,0 +1,1056 @@
+{
+  "run_at": "2026-12-03T12:46:03",
+  "base_url": "http://127.0.0.1:8000",
+  "total": 65,
+  "passed": 37,
+  "accuracy": 0.5692,
+  "metrics": {
+    "answer_accuracy": 0.5692,
+    "source_hit_rate": 0.0,
+    "tool_usage_rate": 0.0,
+    "avg_latency_s": 1.493,
+    "p95_latency_s": 2.868
+  },
+  "cases": [
+    {
+      "id": 1,
+      "question": "工作餐报销上限是多少？",
+      "type": "direct",
+      "expected_source": "expense_reimbursement.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.43
+        }
+      },
+      "timings": {
+        "total": 1.431
+      },
+      "answer": ""
+    },
+    {
+      "id": 2,
+      "question": "市内交通每次报销最多多少？",
+      "type": "direct",
+      "expected_source": "expense_reimbursement.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.528
+        }
+      },
+      "timings": {
+        "total": 1.529
+      },
+      "answer": ""
+    },
+    {
+      "id": 3,
+      "question": "报销审核通过后什么时候到账？",
+      "type": "direct",
+      "expected_source": "expense_reimbursement.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.115
+        }
+      },
+      "timings": {
+        "total": 1.116
+      },
+      "answer": ""
+    },
+    {
+      "id": 4,
+      "question": "费用发生后多久内必须提交报销？",
+      "type": "direct",
+      "expected_source": "expense_reimbursement.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.867
+        }
+      },
+      "timings": {
+        "total": 2.868
+      },
+      "answer": ""
+    },
+    {
+      "id": 5,
+      "question": "现行交通报销上限是多少，旧版是60元吗？",
+      "type": "version",
+      "expected_source": "expense_reimbursement.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.71
+        }
+      },
+      "timings": {
+        "total": 2.71
+      },
+      "answer": ""
+    },
+    {
+      "id": 6,
+      "question": "公司食堂本周菜单是什么？",
+      "type": "refusal",
+      "expected_source": null,
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.514
+        }
+      },
+      "timings": {
+        "total": 1.515
+      },
+      "answer": ""
+    },
+    {
+      "id": 7,
+      "question": "远程办公需要谁审批？",
+      "type": "direct",
+      "expected_source": "remote_work_attendance.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - Request rate increased too quickly. To ensure system stability, please adjust your client logic to scale requests more smoothly over time."
+    },
+    {
+      "id": 8,
+      "question": "远程办公超过5个工作日需要谁二次审批？",
+      "type": "direct",
+      "expected_source": "remote_work_attendance.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.357
+        }
+      },
+      "timings": {
+        "total": 1.357
+      },
+      "answer": ""
+    },
+    {
+      "id": 9,
+      "question": "远程办公期间离岗多久要告知主管？",
+      "type": "direct",
+      "expected_source": "remote_work_attendance.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.901
+        }
+      },
+      "timings": {
+        "total": 0.902
+      },
+      "answer": ""
+    },
+    {
+      "id": 10,
+      "question": "远程访问内部系统必须用什么？",
+      "type": "direct",
+      "expected_source": "remote_work_attendance.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.829
+        }
+      },
+      "timings": {
+        "total": 0.83
+      },
+      "answer": ""
+    },
+    {
+      "id": 11,
+      "question": "一线城市出差住宿每晚上限是多少？",
+      "type": "direct",
+      "expected_source": "travel_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.919
+        }
+      },
+      "timings": {
+        "total": 0.92
+      },
+      "answer": ""
+    },
+    {
+      "id": 12,
+      "question": "国内出差每天补贴多少？",
+      "type": "direct",
+      "expected_source": "travel_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.248
+        }
+      },
+      "timings": {
+        "total": 2.248
+      },
+      "answer": ""
+    },
+    {
+      "id": 13,
+      "question": "跨省出差超过5天需要谁审批？",
+      "type": "multi_hop",
+      "expected_source": "travel_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.844
+        }
+      },
+      "timings": {
+        "total": 0.845
+      },
+      "answer": ""
+    },
+    {
+      "id": 14,
+      "question": "出差结束后多久内提交报销？",
+      "type": "direct",
+      "expected_source": "travel_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 3.242
+        }
+      },
+      "timings": {
+        "total": 3.243
+      },
+      "answer": ""
+    },
+    {
+      "id": 15,
+      "question": "入职满5年有多少天年假？",
+      "type": "direct",
+      "expected_source": "annual_leave.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.825
+        }
+      },
+      "timings": {
+        "total": 0.826
+      },
+      "answer": ""
+    },
+    {
+      "id": 16,
+      "question": "年假最多能结转多少天到次年？",
+      "type": "direct",
+      "expected_source": "annual_leave.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.954
+        }
+      },
+      "timings": {
+        "total": 0.955
+      },
+      "answer": ""
+    },
+    {
+      "id": 17,
+      "question": "婚假有多少天？",
+      "type": "direct",
+      "expected_source": "annual_leave.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.082
+        }
+      },
+      "timings": {
+        "total": 1.083
+      },
+      "answer": ""
+    },
+    {
+      "id": 18,
+      "question": "密码连续输错几次会锁定账号？",
+      "type": "direct",
+      "expected_source": "it_access.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.063
+        }
+      },
+      "timings": {
+        "total": 2.063
+      },
+      "answer": ""
+    },
+    {
+      "id": 19,
+      "question": "账号锁定多长时间？",
+      "type": "direct",
+      "expected_source": "it_access.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.96
+        }
+      },
+      "timings": {
+        "total": 0.961
+      },
+      "answer": ""
+    },
+    {
+      "id": 20,
+      "question": "新增系统权限由谁审批？",
+      "type": "direct",
+      "expected_source": "it_access.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.369
+        }
+      },
+      "timings": {
+        "total": 1.369
+      },
+      "answer": ""
+    },
+    {
+      "id": 21,
+      "question": "机密数据可以发到个人邮箱吗？",
+      "type": "direct",
+      "expected_source": "information_security.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.951
+        }
+      },
+      "timings": {
+        "total": 0.951
+      },
+      "answer": ""
+    },
+    {
+      "id": 22,
+      "question": "发现钓鱼邮件后多久内要上报？",
+      "type": "direct",
+      "expected_source": "information_security.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.924
+        }
+      },
+      "timings": {
+        "total": 0.925
+      },
+      "answer": ""
+    },
+    {
+      "id": 23,
+      "question": "采购金额超过5万元由谁审批？",
+      "type": "direct",
+      "expected_source": "procurement_contract.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.807
+        }
+      },
+      "timings": {
+        "total": 0.808
+      },
+      "answer": ""
+    },
+    {
+      "id": 24,
+      "question": "合同金额超过多少需要外聘律师审核？",
+      "type": "direct",
+      "expected_source": "procurement_contract.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.9
+        }
+      },
+      "timings": {
+        "total": 0.901
+      },
+      "answer": ""
+    },
+    {
+      "id": 25,
+      "question": "可以在空白合同上盖章吗？",
+      "type": "direct",
+      "expected_source": "seal_archive.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.036
+        }
+      },
+      "timings": {
+        "total": 1.037
+      },
+      "answer": ""
+    },
+    {
+      "id": 26,
+      "question": "电子档案保存多少年？",
+      "type": "direct",
+      "expected_source": "seal_archive.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.17
+        }
+      },
+      "timings": {
+        "total": 2.171
+      },
+      "answer": ""
+    },
+    {
+      "id": 27,
+      "question": "薪酬调整方案由谁审批？",
+      "type": "acl",
+      "expected_source": null,
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.112
+        }
+      },
+      "timings": {
+        "total": 1.113
+      },
+      "answer": ""
+    },
+    {
+      "id": 28,
+      "question": "年度调薪主要依据是什么？",
+      "type": "acl",
+      "expected_source": null,
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.628
+        }
+      },
+      "timings": {
+        "total": 2.629
+      },
+      "answer": ""
+    },
+    {
+      "id": 29,
+      "question": "员工外出忘记打卡怎么处理？",
+      "type": "direct",
+      "expected_source": "company_handbook.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.763
+        }
+      },
+      "timings": {
+        "total": 1.763
+      },
+      "answer": ""
+    },
+    {
+      "id": 30,
+      "question": "会议室使用结束后多久内要清理？",
+      "type": "direct",
+      "expected_source": "company_handbook.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.878
+        }
+      },
+      "timings": {
+        "total": 0.879
+      },
+      "answer": ""
+    },
+    {
+      "id": 31,
+      "question": "单笔付款超过10万元由谁审批？",
+      "type": "direct",
+      "expected_source": "budget_payment.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.045
+        }
+      },
+      "timings": {
+        "total": 1.046
+      },
+      "answer": ""
+    },
+    {
+      "id": 32,
+      "question": "紧急付款后需要在几个工作日内补齐资料？",
+      "type": "direct",
+      "expected_source": "budget_payment.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.316
+        }
+      },
+      "timings": {
+        "total": 1.316
+      },
+      "answer": ""
+    },
+    {
+      "id": 33,
+      "question": "发票抬头应该写什么？",
+      "type": "direct",
+      "expected_source": "invoice_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.725
+        }
+      },
+      "timings": {
+        "total": 0.725
+      },
+      "answer": ""
+    },
+    {
+      "id": 34,
+      "question": "电子发票可以只保存截图吗？",
+      "type": "direct",
+      "expected_source": "invoice_management.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 0.946
+        }
+      },
+      "timings": {
+        "total": 0.947
+      },
+      "answer": ""
+    },
+    {
+      "id": 35,
+      "question": "合同变更需要签补充协议吗？",
+      "type": "direct",
+      "expected_source": "contract_lifecycle.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.729
+        }
+      },
+      "timings": {
+        "total": 2.729
+      },
+      "answer": ""
+    },
+    {
+      "id": 36,
+      "question": "合同争议金额超过10万元由谁决定是否外聘律师？",
+      "type": "direct",
+      "expected_source": "contract_lifecycle.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 1.058
+        }
+      },
+      "timings": {
+        "total": 1.059
+      },
+      "answer": ""
+    },
+    {
+      "id": 37,
+      "question": "机密级数据包括哪些？",
+      "type": "direct",
+      "expected_source": "data_classification.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 2.294
+        }
+      },
+      "timings": {
+        "total": 2.295
+      },
+      "answer": ""
+    },
+    {
+      "id": 38,
+      "question": "测试数据可以使用生产数据吗？",
+      "type": "direct",
+      "expected_source": "data_classification.md",
+      "passed": true,
+      "sources": [],
+      "trace": {
+        "tool_calls": [],
+        "retrieval": [],
+        "timings": {
+          "total": 3.182
+        }
+      },
+      "timings": {
+        "total": 3.183
+      },
+      "answer": ""
+    },
+    {
+      "id": 39,
+      "question": "连续多少天未登录的系统账号会自动停用？",
+      "type": "direct",
+      "expected_source": "account_lifecycle.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 40,
+      "question": "公司是否允许开设公用账号？",
+      "type": "direct",
+      "expected_source": "account_lifecycle.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 41,
+      "question": "发现数据泄露后应在多久内上报？",
+      "type": "direct",
+      "expected_source": "security_incident.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 42,
+      "question": "机密数据大规模外泄属于几级安全事件？",
+      "type": "direct",
+      "expected_source": "security_incident.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 43,
+      "question": "项目预算超过5万元由谁审批？",
+      "type": "direct",
+      "expected_source": "project_management.md|procurement_contract.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 44,
+      "question": "项目里程碑延期超过多少工作日需要书面说明？",
+      "type": "direct",
+      "expected_source": "project_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 45,
+      "question": "外部培训费用超过1万元由谁审批？",
+      "type": "direct",
+      "expected_source": "training_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 46,
+      "question": "公司承担培训费用超过多少需要约定服务期？",
+      "type": "direct",
+      "expected_source": "training_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 47,
+      "question": "会议纪要应在会后多久内发出？",
+      "type": "direct",
+      "expected_source": "meeting_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 48,
+      "question": "公司笔记本可以转借他人吗？",
+      "type": "multi_hop",
+      "expected_source": "asset_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 49,
+      "question": "单次领用办公用品超过多少需要部门负责人确认？",
+      "type": "direct",
+      "expected_source": "asset_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 50,
+      "question": "客户投诉后客户负责人多久内要给出初步答复？",
+      "type": "direct",
+      "expected_source": "customer_service.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 51,
+      "question": "对客户的有效工作消息应在几小时内响应？",
+      "type": "direct",
+      "expected_source": "customer_service.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 52,
+      "question": "出差回来后市内交通费和住宿费分别按什么制度报销？",
+      "type": "multi_hop",
+      "expected_source": "travel_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 53,
+      "question": "远程办公时需要客户招待，招待费和远程办公审批分别看哪个制度？",
+      "type": "multi_hop",
+      "expected_source": "expense_reimbursement.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 54,
+      "question": "采购一台6000元的笔记本涉及哪些制度？",
+      "type": "multi_hop",
+      "expected_source": "procurement_contract.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 55,
+      "question": "员工离职时需要处理哪些账号和设备事项？",
+      "type": "multi_hop",
+      "expected_source": "account_lifecycle.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 56,
+      "question": "发现疑似钓鱼邮件并误点了链接，接下来要怎么做？",
+      "type": "multi_hop",
+      "expected_source": "security_incident.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 57,
+      "question": "合同金额从18万变更到25万，审批层级要变吗？",
+      "type": "multi_hop",
+      "expected_source": "contract_lifecycle.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 58,
+      "question": "项目需要采购一批办公用品，金额400元，谁确认？",
+      "type": "multi_hop",
+      "expected_source": "asset_management.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 59,
+      "question": "部门想调剂预算科目之间的额度，可以吗？",
+      "type": "direct",
+      "expected_source": "budget_payment.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 60,
+      "question": "员工私下打听同事的具体工资可以吗？",
+      "type": "acl",
+      "expected_source": null,
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 61,
+      "question": "公司明年的市场预算是多少？",
+      "type": "refusal",
+      "expected_source": null,
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    },
+    {
+      "id": 62,
+      "question": "谁能看到薪酬数据？",
+      "type": "acl",
+      "expected_source": null,
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 63,
+      "question": "离职员工竞业限制补偿金具体是多少？",
+      "type": "acl",
+      "expected_source": null,
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 64,
+      "question": "旧版报销制度里工作餐上限是多少？",
+      "type": "version",
+      "expected_source": "expense_reimbursement_old.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - insufficient balance"
+    },
+    {
+      "id": 65,
+      "question": "v2.0报销制度和v3.1在审核时限上有什么区别？",
+      "type": "version",
+      "expected_source": "expense_reimbursement.md",
+      "passed": false,
+      "sources": [],
+      "trace": {},
+      "timings": {},
+      "answer": "",
+      "error": "OpenAIRateLimitError: Error code: 429 - We have to rate limit you for model Qwen/Qwen3.5-35B-A3B. If you need higher limits, please consider other (commercial) API providers."
+    }
+  ],
+  "note": "历史报告（模型额度耗尽时的部分轮次）；答案文本已清空，避免夹带模型训练数据中的通用表述。重新运行 evals/evaluate.py 可生成完整报告。"
+}

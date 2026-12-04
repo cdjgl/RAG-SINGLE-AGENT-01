@@ -1,0 +1,341 @@
+{
+  "sources": {
+    "data/raw/business/policies/account_lifecycle.md": {
+      "hash": "f77f76a7bd40d759",
+      "ids": [
+        "831c8b0414b0c8e4bd3e",
+        "9f06a5b3ba9518124964",
+        "b5283a00de4acab42296",
+        "fcd99c7fc0917a4711ca",
+        "3327585384f1d64e75bf",
+        "7c541b1a0de4a801aff1",
+        "5ec80417fc89f8bf9ff3"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/annual_leave.md": {
+      "hash": "00ddd0dcdeb7f847",
+      "ids": [
+        "991042ffb93ca1515e37",
+        "ab050480da0f38fd5003",
+        "802f995a297667cb4029",
+        "dbe8baca6ef70d264a0c",
+        "97eabb41403d7e3a846f",
+        "5c61406d9fad055906ba",
+        "001f2fe5e9820e91b54b"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/asset_management.md": {
+      "hash": "9efe0377682b4c18",
+      "ids": [
+        "18dcd04aed35665f19cb",
+        "08bc4c34757b1d02c3cc",
+        "b8e71344064152ea16b8",
+        "10bebfb6d2d0d4c4c3d9",
+        "c7a7b0d95137d3063dee",
+        "e1b9d0ed172c00e63814",
+        "af774fb40e971a44436b"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/budget_payment.md": {
+      "hash": "4cc7382916597822",
+      "ids": [
+        "e8a1bf354af69009d9f6",
+        "27d5e15ee002ca97f78e",
+        "16141c239d7724e9685b",
+        "4364775ba0c88e80a8e5",
+        "501a209978379ba22f8f",
+        "a7bd342c0ffe56afb912",
+        "c66bf01b0eca71403f64"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/company_handbook.md": {
+      "hash": "dfe4c5c3c0762b76",
+      "ids": [
+        "e2bb08a4a364e668a901",
+        "0172d7393118148a83ad",
+        "e9f05c856b16c886d15c",
+        "5055f5440925928150a0",
+        "101fab701b25ace26aa0",
+        "fb6750f4b0cfa3818af2",
+        "fb5868aed39afb1335e3"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/contract_lifecycle.md": {
+      "hash": "92801fff49dcbe92",
+      "ids": [
+        "c299b34b3bf3f758043f",
+        "3f7ceecef5f6ae74d572",
+        "c12426126f4e44b43763",
+        "d2a6789c1cad025e9745",
+        "e2e6f3c83cfe558134e0",
+        "db1fd785f258024c1956",
+        "9c82eb3b1b5acddf10f3"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/customer_service.md": {
+      "hash": "309883b3f52a97df",
+      "ids": [
+        "17e38bd5a606658304db",
+        "ea5ad78165f269596a9f",
+        "1b0aa54643dcb9acfd5c",
+        "c254944ef70c8c4d8859",
+        "ed1479ad710215775362",
+        "5f5dc54892dc9111f7be",
+        "418b0e63835c00f9312a"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/data_classification.md": {
+      "hash": "3570cb655c206ebd",
+      "ids": [
+        "3d966624e4f7b613b26c",
+        "12bfd49332a11c37b4dc",
+        "b5345b79f3a987f3e812",
+        "3588de3b420f4f7c8470",
+        "37f53771b625dd9f41f7",
+        "dd0933c84d38cd8df9dd",
+        "f88f281dc73fe9e8a6f2"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/expense_reimbursement.md": {
+      "hash": "5eb865cfa9dbf96a",
+      "ids": [
+        "9204f582e60ab61a385f",
+        "1fd0723e20c6aeac0359",
+        "7bdebaa288486ba63e6a",
+        "f345f9408b5f5685dc4a",
+        "1f4259c1e848113366a4",
+        "04653c17f2228c4631c3",
+        "82df3d218f55dd18cdb2"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/expense_reimbursement_old.md": {
+      "hash": "e3e317d6beece04e",
+      "ids": [
+        "698f501f40c8e0ed8706",
+        "357e358675f8740fee6a",
+        "e21802b56256e1d5cabc"
+      ],
+      "chunks": 3
+    },
+    "data/raw/business/policies/information_security.md": {
+      "hash": "1361eda4772fa109",
+      "ids": [
+        "48b3adb29b80122b7c15",
+        "2d251202c19e9834dcc7",
+        "64949c619740171872cd",
+        "33b47cbbdd4c39b54176",
+        "d703803643b10471b308",
+        "dd5fd066ad6ec59cd5c6",
+        "126721ee97775e8ca5cf"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/invoice_management.md": {
+      "hash": "ed15ae591c704a8b",
+      "ids": [
+        "d00ea832cad564eaff3f",
+        "31591e8c7a808680d9c6",
+        "87c674ec4e24da3909a7",
+        "aa8ba93b2731ff7d73e0",
+        "ec9402eafeb39a6ed344",
+        "f0c288cfe9f6544c964a",
+        "ac24a366c31c4e062623"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/it_access.md": {
+      "hash": "bda396dbfc8c1b2e",
+      "ids": [
+        "d7a0399900ced6149953",
+        "266ceed15d5e8c9aa0a5",
+        "041feca61cf51cd270bc",
+        "16de1ea8ba8ebf7543c2",
+        "3222a53f61d381bb2499",
+        "a8a374fb5d7866e2370c",
+        "a015a1261e96fdcd5287"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/meeting_management.md": {
+      "hash": "57c2eb2ccb9f4b17",
+      "ids": [
+        "4c243ad251bb0df5c492",
+        "cbd5d0e5414a3f0ca3be",
+        "0cda781413a71c90b0db",
+        "5e709ac53b7f58925eb9",
+        "8f58802b2b4a98305094",
+        "abb2ef8a7323334afd7a",
+        "e2936977e02307f0d3f3"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/offboarding.md": {
+      "hash": "0b4405d30480c73f",
+      "ids": [
+        "cff5cbe73796eae7e658",
+        "8c8ac08f70229b641ce1",
+        "778d34dd000b612f7aa4",
+        "e0a0ad0d37bff3e626a8",
+        "5696405085030c43fc11",
+        "8f10ee3c45aff4178a30",
+        "5aa8ac6fc8e71bfdfbee"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/procurement_contract.md": {
+      "hash": "e4460987df0005f4",
+      "ids": [
+        "5ce60d9538cf93260c9e",
+        "1379bd8dc6768af91d52",
+        "5e20d875a6eae3f68c94",
+        "9e95fc458c35ae7a2b59",
+        "5718efbf39163251aa70",
+        "5c97714851fae5dc32aa",
+        "f0054a87ff97340cb358"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/project_management.md": {
+      "hash": "c6c39f1515bb0ac9",
+      "ids": [
+        "698530aecde16b431d90",
+        "eec02b54d1a907796a57",
+        "c9038aeff81e6a3dbdc5",
+        "c5e6482f899d0c6a3687",
+        "bc1034bf2d1b5f3f47d7",
+        "41fd226f56b0b7bc7823",
+        "3551949b4d78b96093d2"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/remote_work_attendance.md": {
+      "hash": "76d98ae4772930a1",
+      "ids": [
+        "fccae36c071dba4f0fef",
+        "be73073c13639b337f64",
+        "2f2403a3ca835fb492e7",
+        "1d1a36f963934d4bf08f",
+        "6a7216d9ba43c8009dc6",
+        "f144a462220c7d31baf7",
+        "242a8ebcea5073cf5e69"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/salary_welfare.md": {
+      "hash": "b05d7c9e90b64c38",
+      "ids": [
+        "0a1f14a648d90b91e9b5",
+        "98620815679b17bd47dd",
+        "7afd10cf1d0cc7f9583c",
+        "63aa76af9d483c271c1c",
+        "29dfaf883682609a116c",
+        "1009816c549dd94c98cc"
+      ],
+      "chunks": 6
+    },
+    "data/raw/business/policies/seal_archive.md": {
+      "hash": "91951a23a95045ea",
+      "ids": [
+        "f490c35a19e37cddf60f",
+        "e9ff0b9b35fa5659a621",
+        "6459ab2a303d06ac8d74",
+        "615daa7d24f3c74515ee",
+        "52dc1cdfa8375df1ef4f",
+        "7b46fc53bd793808af0b",
+        "a2bb3d9928dc6cc516ce"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/security_incident.md": {
+      "hash": "74ec9a4a4dea368e",
+      "ids": [
+        "fb38f16af5496e1a768f",
+        "0c7ecccd3bcfa8596901",
+        "bed15aa97c60e9702493",
+        "d14d0b0c5802d6652ee5",
+        "107535ea65498a0d9bff",
+        "0a1eca0d8057ea061df1",
+        "cb1865a00f2c357b3d76"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/training_management.md": {
+      "hash": "f858c44641792f6c",
+      "ids": [
+        "c62bd5a6e301a4fb9d2c",
+        "0e7d90291aa4431fbb8c",
+        "b1492e2da36c7604805d",
+        "6df8f15796c926a80063",
+        "40fbfe44ee83b96b8723",
+        "d0664fe2f0df34ad35dc",
+        "d07580a80db07c0301ef"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/policies/travel_management.md": {
+      "hash": "983feeed74ad3042",
+      "ids": [
+        "4c777a786386d08f745d",
+        "1b58d6627761f7b8a124",
+        "4a88d1f8ac759019e1bd",
+        "05f8f5775fd63872fbf1",
+        "8cb839319d9f64b9b3c5",
+        "e430607ca9a4a55a0c85",
+        "9610b158b783a75ba6cb"
+      ],
+      "chunks": 7
+    },
+    "data/raw/business/rag_learning_path.md": {
+      "hash": "7c44aed31526518b",
+      "ids": [
+        "d08cc9a20a36b08d1b03",
+        "f3d1975eb14ce28f3af5",
+        "e1d0cf8c1f121b9e1d86",
+        "8859c46f284c3b085500"
+      ],
+      "chunks": 4
+    },
+    "data/raw/demo/faq.md": {
+      "hash": "c13efec16326018b",
+      "ids": [
+        "9019c36e581fbb78aab6",
+        "e3e402b52708e229d62c",
+        "48b89223c0fcec5718cd",
+        "2dbe26ee70b88c295d59"
+      ],
+      "chunks": 4
+    },
+    "data/raw/demo/hr_policy.md": {
+      "hash": "dc1897d2161fff6b",
+      "ids": [
+        "2ca619fd4ef57cb2e2ee",
+        "ff38db82243fc4e017a6",
+        "933a15e75cbc4122d810",
+        "0902cdeb4630ac96ae6d"
+      ],
+      "chunks": 4
+    },
+    "data/raw/demo/sop.md": {
+      "hash": "974643234870be78",
+      "ids": [
+        "71e8eef05e84fe43bff5",
+        "181a5fe9459902f994fb",
+        "fcd552876593ae6e44a0",
+        "7bbe39b0e34466d0346f",
+        "0451e2bf819409bfc453",
+        "b7ccfe3a0f33cde11a96"
+      ],
+      "chunks": 6
+    }
+  },
+  "updated_at": "2026-12-04 13:01:07"
+}

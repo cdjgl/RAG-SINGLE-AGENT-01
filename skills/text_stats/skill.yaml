@@ -1,0 +1,6 @@
+name: text_stats
+description: 统计文本的字符数、词数与行数
+version: 1.0.0
+enabled: true
+entrypoint: implementation.py
+function: text_stats

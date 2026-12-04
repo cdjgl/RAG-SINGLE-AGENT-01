@@ -1,0 +1,2933 @@
+[
+  {
+    "id": "831c8b0414b0c8e4bd3e",
+    "text": "# 账号生命周期管理\n版本: v1.0\n生效日期: 2026-09-01\n可见范围: public",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "chunk_index": 0,
+      "chunk_id": "831c8b0414b0c8e4bd3e"
+    }
+  },
+  {
+    "id": "9f06a5b3ba9518124964",
+    "text": "## 一、适用对象  \n适用于公司所有业务系统的账号开通、变更、停用和注销。基础办公账号按《IT 账号与权限管理》执行。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "一、适用对象",
+      "chunk_index": 1,
+      "chunk_id": "9f06a5b3ba9518124964"
+    }
+  },
+  {
+    "id": "b5283a00de4acab42296",
+    "text": "## 二、账号开通  \n业务系统账号由用人部门在系统数据责任人确认后申请。账号应与真实人员一一对应，禁止开设公用账号或匿名账号。  \n临时账号需注明有效期，到期由系统自动停用。延长使用需重新申请。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "二、账号开通",
+      "chunk_index": 2,
+      "chunk_id": "b5283a00de4acab42296"
+    }
+  },
+  {
+    "id": "fcd99c7fc0917a4711ca",
+    "text": "## 三、账号变更  \n员工转岗时，原系统权限在转岗生效后 3 个工作日内回收，新权限按申请流程开通。  \n员工姓名、部门等信息变更的，由人力资源部同步至各系统，系统管理员不得自行修改。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "三、账号变更",
+      "chunk_index": 3,
+      "chunk_id": "fcd99c7fc0917a4711ca"
+    }
+  },
+  {
+    "id": "3327585384f1d64e75bf",
+    "text": "## 四、停用与注销  \n连续 90 天未登录的系统账号自动停用。停用账号需经本人或部门负责人申请方可恢复。  \n员工离职的账号按离职制度和 IT 权限制度回收，注销记录保留在数据资产目录中。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "四、停用与注销",
+      "chunk_index": 4,
+      "chunk_id": "3327585384f1d64e75bf"
+    }
+  },
+  {
+    "id": "7c541b1a0de4a801aff1",
+    "text": "## 五、审计  \n系统每季度输出账号清单，由数据责任人核对。发现闲置账号、共享账号或权限异常的，应在 5 个工作日内处理。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "五、审计",
+      "chunk_index": 5,
+      "chunk_id": "7c541b1a0de4a801aff1"
+    }
+  },
+  {
+    "id": "5ec80417fc89f8bf9ff3",
+    "text": "## 六、责任  \n开设公用账号、冒用他人账号或隐瞒账号异常的，按信息安全制度处理。",
+    "metadata": {
+      "title": "账号生命周期管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/account_lifecycle.md",
+      "format": "md",
+      "source_hash": "f77f76a7bd40d759",
+      "h1": "账号生命周期管理",
+      "h2": "六、责任",
+      "chunk_index": 6,
+      "chunk_id": "5ec80417fc89f8bf9ff3"
+    }
+  },
+  {
+    "id": "991042ffb93ca1515e37",
+    "text": "# 年假与假期管理\n版本: v2.0\n生效日期: 2026-01-01\n可见范围: public",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "chunk_index": 7,
+      "chunk_id": "991042ffb93ca1515e37"
+    }
+  },
+  {
+    "id": "ab050480da0f38fd5003",
+    "text": "## 一、适用对象  \n适用于公司全体正式员工。入职年限以人事系统登记的连续工龄为准。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "一、适用对象",
+      "chunk_index": 8,
+      "chunk_id": "ab050480da0f38fd5003"
+    }
+  },
+  {
+    "id": "802f995a297667cb4029",
+    "text": "## 二、年假天数  \n入职满 1 年不满 5 年：10 天。满 5 年不满 10 年：15 天。满 10 年：20 天。  \n入职当年按剩余月份折算，不足 1 天部分舍去。折算公式为：当年度应休天数 = 全年标准天数 × 剩余月份 ÷ 12，结果向下取整。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "二、年假天数",
+      "chunk_index": 9,
+      "chunk_id": "802f995a297667cb4029"
+    }
+  },
+  {
+    "id": "dbe8baca6ef70d264a0c",
+    "text": "## 三、申请规则  \n年假至少提前 3 个工作日申请。连续休假超过 5 天的，需部门负责人审批。  \n年假原则上当年休完。确因工作无法休完的，最多可结转 5 天至次年 3 月 31 日，逾期作废。  \n部门应统筹安排年度休假计划，避免集中休假影响业务连续性。员工因工作需要被取消已批准年假的，由主管在新休假时段中优先安排。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "三、申请规则",
+      "chunk_index": 10,
+      "chunk_id": "dbe8baca6ef70d264a0c"
+    }
+  },
+  {
+    "id": "97eabb41403d7e3a846f",
+    "text": "## 四、其他假期  \n法定节假日按国家规定执行。婚假 10 天，需提前 10 个工作日申请。丧假 3 天，直系亲属可另加 2 天。  \n病假超过 2 天需提交医院证明。事假按日工资扣除。  \n产假、陪产假按国家和地方规定执行，申请流程在 OA 中另设入口。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "四、其他假期",
+      "chunk_index": 11,
+      "chunk_id": "97eabb41403d7e3a846f"
+    }
+  },
+  {
+    "id": "5c61406d9fad055906ba",
+    "text": "## 五、例外情形  \n- 紧急家庭事务：可先电话告知主管，复工后 2 个工作日内补交申请。\n- 跨年度结转：因项目周期确实无法在当年休完且超过 5 天的，需部门负责人书面说明并报人力资源部备案。\n- 离职时未休年假：按日工资折算，在最后一次工资结算中一并发放。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "五、例外情形",
+      "chunk_index": 12,
+      "chunk_id": "5c61406d9fad055906ba"
+    }
+  },
+  {
+    "id": "001f2fe5e9820e91b54b",
+    "text": "## 六、责任与违规  \n虚报工龄或伪造假期证明的，按员工手册处理。  \n主管无正当理由反复驳回年假申请，员工可向人力资源部申诉，人力资源部应在 5 个工作日内核实并答复。",
+    "metadata": {
+      "title": "年假与假期管理",
+      "version": "v2.0",
+      "effective_date": "2026-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/annual_leave.md",
+      "format": "md",
+      "source_hash": "00ddd0dcdeb7f847",
+      "h1": "年假与假期管理",
+      "h2": "六、责任与违规",
+      "chunk_index": 13,
+      "chunk_id": "001f2fe5e9820e91b54b"
+    }
+  },
+  {
+    "id": "18dcd04aed35665f19cb",
+    "text": "# 固定资产与办公用品管理\n版本: v1.0\n生效日期: 2026-02-01\n可见范围: public",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "chunk_index": 14,
+      "chunk_id": "18dcd04aed35665f19cb"
+    }
+  },
+  {
+    "id": "08bc4c34757b1d02c3cc",
+    "text": "## 一、适用对象  \n适用于公司固定资产的采购、领用、归还和报废，以及办公用品的领用。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "一、适用对象",
+      "chunk_index": 15,
+      "chunk_id": "08bc4c34757b1d02c3cc"
+    }
+  },
+  {
+    "id": "b8e71344064152ea16b8",
+    "text": "## 二、资产采购  \n固定资产采购按采购与合同审批流程执行。单笔金额超过 5000 元的纳入固定资产台账。  \n资产入库后由行政部贴资产标签，注明编号和保管人。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "二、资产采购",
+      "chunk_index": 16,
+      "chunk_id": "b8e71344064152ea16b8"
+    }
+  },
+  {
+    "id": "10bebfb6d2d0d4c4c3d9",
+    "text": "## 三、领用与保管  \n资产领用需登记保管人。保管人对资产安全负责，不得擅自转借或带离办公场所。  \n公司笔记本不得转借他人，外带需登记用途和归还时间。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "三、领用与保管",
+      "chunk_index": 17,
+      "chunk_id": "10bebfb6d2d0d4c4c3d9"
+    }
+  },
+  {
+    "id": "c7a7b0d95137d3063dee",
+    "text": "## 四、归还与调拨  \n员工岗位变动或离职时，应归还所保管资产。行政部在归还时核对外观和功能，损坏的按资产管理制度处理。  \n部门间调拨资产需在台账中变更保管人，不得私下转移。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "四、归还与调拨",
+      "chunk_index": 18,
+      "chunk_id": "c7a7b0d95137d3063dee"
+    }
+  },
+  {
+    "id": "e1b9d0ed172c00e63814",
+    "text": "## 五、报废  \n资产达到使用年限或无法正常使用的，由保管人提出报废申请。报废需经部门负责人和财务部确认，金额较大的报分管领导审批。  \n报废资产由行政部统一处置，不得自行丢弃或变卖。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "五、报废",
+      "chunk_index": 19,
+      "chunk_id": "e1b9d0ed172c00e63814"
+    }
+  },
+  {
+    "id": "af774fb40e971a44436b",
+    "text": "## 六、办公用品  \n办公用品按月度计划领用，单次领用超过 300 元的需部门负责人确认。重复领用或浪费的，行政部有权核减后续额度。",
+    "metadata": {
+      "title": "固定资产与办公用品管理",
+      "version": "v1.0",
+      "effective_date": "2026-02-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/asset_management.md",
+      "format": "md",
+      "source_hash": "9efe0377682b4c18",
+      "h1": "固定资产与办公用品管理",
+      "h2": "六、办公用品",
+      "chunk_index": 20,
+      "chunk_id": "af774fb40e971a44436b"
+    }
+  },
+  {
+    "id": "e8a1bf354af69009d9f6",
+    "text": "# 预算与付款管理\n版本: v1.1\n生效日期: 2026-07-01\n可见范围: public",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "chunk_index": 21,
+      "chunk_id": "e8a1bf354af69009d9f6"
+    }
+  },
+  {
+    "id": "27d5e15ee002ca97f78e",
+    "text": "## 一、适用对象  \n适用于公司各部门年度预算编制、预算调整和对供应商的付款申请。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "一、适用对象",
+      "chunk_index": 22,
+      "chunk_id": "27d5e15ee002ca97f78e"
+    }
+  },
+  {
+    "id": "16141c239d7724e9685b",
+    "text": "## 二、预算编制  \n年度预算按\"自下而上编制、自上而下平衡\"的原则进行。各部门在每年 11 月提交次年预算草案，财务部汇总后报分管领导审批。  \n预算科目包括人员费用、市场费用、办公费用和资本性支出。不同科目之间不得自行调剂。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "二、预算编制",
+      "chunk_index": 23,
+      "chunk_id": "16141c239d7724e9685b"
+    }
+  },
+  {
+    "id": "4364775ba0c88e80a8e5",
+    "text": "## 三、预算调整  \n预算执行中确需调整的，由部门提交调整申请，说明调整原因、金额和影响。调整金额在部门年度预算 10% 以内的由财务部审批，超过 10% 的报分管领导审批。  \n预算调整应在事项发生前提出，事后追认需附书面说明。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "三、预算调整",
+      "chunk_index": 24,
+      "chunk_id": "4364775ba0c88e80a8e5"
+    }
+  },
+  {
+    "id": "501a209978379ba22f8f",
+    "text": "## 四、付款申请  \n对供应商付款需在合同或采购申请通过后发起，付款申请应附发票、验收单和审批记录。  \n单笔付款 1 万元以下由财务经理审批；1 万元至 10 万元由财务负责人审批；超过 10 万元需分管领导审批。  \n财务部在收到完整付款资料后 5 个工作日内完成审核，审核通过后按合同约定的付款周期执行。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "四、付款申请",
+      "chunk_index": 25,
+      "chunk_id": "501a209978379ba22f8f"
+    }
+  },
+  {
+    "id": "a7bd342c0ffe56afb912",
+    "text": "## 五、例外情形  \n- 紧急付款：需分管领导书面批准，并在付款后 3 个工作日内补齐资料。\n- 预付款：需合同约定或经财务负责人审批，预付款应在后续结算中抵扣。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "五、例外情形",
+      "chunk_index": 26,
+      "chunk_id": "a7bd342c0ffe56afb912"
+    }
+  },
+  {
+    "id": "c66bf01b0eca71403f64",
+    "text": "## 六、责任  \n无预算或超预算支出原则上不予付款。虚构验收或重复申请付款的，按员工手册处理。",
+    "metadata": {
+      "title": "预算与付款管理",
+      "version": "v1.1",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/budget_payment.md",
+      "format": "md",
+      "source_hash": "4cc7382916597822",
+      "h1": "预算与付款管理",
+      "h2": "六、责任",
+      "chunk_index": 27,
+      "chunk_id": "c66bf01b0eca71403f64"
+    }
+  },
+  {
+    "id": "e2bb08a4a364e668a901",
+    "text": "# 员工手册总则\n版本: v2.2\n生效日期: 2026-09-01\n可见范围: public",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "chunk_index": 28,
+      "chunk_id": "e2bb08a4a364e668a901"
+    }
+  },
+  {
+    "id": "0172d7393118148a83ad",
+    "text": "## 一、适用对象  \n适用对象为公司全体正式员工。外包人员、实习生和顾问按合同或另行约定执行。  \n员工应遵守本手册及公司发布的其他制度。部门内部规定不得与公司级制度冲突。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "一、适用对象",
+      "chunk_index": 29,
+      "chunk_id": "0172d7393118148a83ad"
+    }
+  },
+  {
+    "id": "e9f05c856b16c886d15c",
+    "text": "## 二、工作时间与考勤  \n标准工作时间为周一至周五 09:00—18:00，午休 12:00—13:00。考勤以 OA 打卡记录为准，因公外出需在 OA 提交外出登记。  \n忘记打卡应在 3 个工作日内补卡，每月最多补卡 3 次。超过次数的按半天事假处理。  \n因公外出未打卡的，应在外出登记中注明地点和事由，可不计入补卡次数。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "二、工作时间与考勤",
+      "chunk_index": 30,
+      "chunk_id": "e9f05c856b16c886d15c"
+    }
+  },
+  {
+    "id": "5055f5440925928150a0",
+    "text": "## 三、请假  \n事假、病假、年假均需提前在 OA 提交申请。病假超过 2 天的，复工后需提交医院证明。紧急请假可先电话告知主管，并在复工当日补交申请。  \n未经批准擅自离岗的，按旷工处理。连续旷工 3 日以上的，按员工手册相关规定处理。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "三、请假",
+      "chunk_index": 31,
+      "chunk_id": "5055f5440925928150a0"
+    }
+  },
+  {
+    "id": "101fab701b25ace26aa0",
+    "text": "## 四、办公秩序  \n办公区域禁止存放易燃易爆物品。会议室使用需提前预约，会议结束后 10 分钟内清理白板与桌面。  \n办公工位不得存放客户原件资料和机密纸质文件。离开工位时应锁屏，携带笔记本外出应登记。  \n访客需在前台登记并由接待人陪同，不得自行进入办公区域。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "四、办公秩序",
+      "chunk_index": 32,
+      "chunk_id": "101fab701b25ace26aa0"
+    }
+  },
+  {
+    "id": "fb6750f4b0cfa3818af2",
+    "text": "## 五、沟通与反馈  \n员工对制度有疑问的，可先查阅知识库对应制度；仍有疑问的，向人力资源部或制度归口部门咨询。  \n员工认为制度内容不合理的，可通过意见反馈渠道提出，归口部门应在 10 个工作日内答复。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "五、沟通与反馈",
+      "chunk_index": 33,
+      "chunk_id": "fb6750f4b0cfa3818af2"
+    }
+  },
+  {
+    "id": "fb5868aed39afb1335e3",
+    "text": "## 六、制度冲突与修订  \n本手册与部门内部规定冲突时，以生效日期较新的公司级制度为准；同级制度冲突时，以人力资源部发布版本为准。  \n制度修订后，原版本归档保留，仅作为历史查询依据，不再作为现行执行标准。",
+    "metadata": {
+      "title": "员工手册总则",
+      "version": "v2.2",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/company_handbook.md",
+      "format": "md",
+      "source_hash": "dfe4c5c3c0762b76",
+      "h1": "员工手册总则",
+      "h2": "六、制度冲突与修订",
+      "chunk_index": 34,
+      "chunk_id": "fb5868aed39afb1335e3"
+    }
+  },
+  {
+    "id": "c299b34b3bf3f758043f",
+    "text": "# 合同履行与变更管理\n版本: v1.0\n生效日期: 2026-09-15\n可见范围: public",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "chunk_index": 35,
+      "chunk_id": "c299b34b3bf3f758043f"
+    }
+  },
+  {
+    "id": "3f7ceecef5f6ae74d572",
+    "text": "## 一、适用对象  \n适用于公司对外签署合同后的履约跟踪、变更和解除。合同签署前的申请与评审按《采购与合同审批》执行。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "一、适用对象",
+      "chunk_index": 36,
+      "chunk_id": "3f7ceecef5f6ae74d572"
+    }
+  },
+  {
+    "id": "c12426126f4e44b43763",
+    "text": "## 二、履约跟踪  \n合同签署后，业务部门应指定履约责任人，并在合同台账中登记关键节点，包括交付时间、验收节点和付款节点。  \n履约责任人应在每个关键节点完成后 2 个工作日内更新台账。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "二、履约跟踪",
+      "chunk_index": 37,
+      "chunk_id": "c12426126f4e44b43763"
+    }
+  },
+  {
+    "id": "d2a6789c1cad025e9745",
+    "text": "## 三、合同变更  \n合同内容发生变更的，应签署书面补充协议，并按原合同审批流程重新评审。口头约定不作为变更依据。  \n变更金额导致合同总额触及更高审批层级的，按变更后的总额重新审批。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "三、合同变更",
+      "chunk_index": 38,
+      "chunk_id": "d2a6789c1cad025e9745"
+    }
+  },
+  {
+    "id": "e2e6f3c83cfe558134e0",
+    "text": "## 四、合同解除  \n符合合同约定解除条件的，业务部门应收集证据并提出解除申请，经法务评审后报原审批层级批准。  \n对方违约的，应及时发函催告并保留送达记录。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "四、合同解除",
+      "chunk_index": 39,
+      "chunk_id": "e2e6f3c83cfe558134e0"
+    }
+  },
+  {
+    "id": "db1fd785f258024c1956",
+    "text": "## 五、争议处理  \n发生合同争议的，业务部门应在 3 个工作日内将材料移交法务，不得自行与对方达成和解或承诺赔偿。  \n争议金额超过 10 万元的，由法务报分管领导决定是否外聘律师。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "五、争议处理",
+      "chunk_index": 40,
+      "chunk_id": "db1fd785f258024c1956"
+    }
+  },
+  {
+    "id": "9c82eb3b1b5acddf10f3",
+    "text": "## 六、归档  \n补充协议、变更记录和争议处理文件与原合同一并归档，保存期限按档案管理制度执行。",
+    "metadata": {
+      "title": "合同履行与变更管理",
+      "version": "v1.0",
+      "effective_date": "2026-09-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/contract_lifecycle.md",
+      "format": "md",
+      "source_hash": "92801fff49dcbe92",
+      "h1": "合同履行与变更管理",
+      "h2": "六、归档",
+      "chunk_index": 41,
+      "chunk_id": "9c82eb3b1b5acddf10f3"
+    }
+  },
+  {
+    "id": "17e38bd5a606658304db",
+    "text": "# 客户对接与服务规范\n版本: v1.0\n生效日期: 2026-05-15\n可见范围: public",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "chunk_index": 42,
+      "chunk_id": "17e38bd5a606658304db"
+    }
+  },
+  {
+    "id": "ea5ad78165f269596a9f",
+    "text": "## 一、适用对象  \n适用于公司员工与客户的日常沟通、需求响应和投诉处理。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "一、适用对象",
+      "chunk_index": 43,
+      "chunk_id": "ea5ad78165f269596a9f"
+    }
+  },
+  {
+    "id": "1b0aa54643dcb9acfd5c",
+    "text": "## 二、沟通要求  \n对客户的有效工作消息应在 4 个工作小时内响应。紧急事项由值班人员先行处理，并在 1 小时内通知责任人。  \n对客户作出的承诺应有书面记录，不得口头承诺交付时间、价格或功能范围。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "二、沟通要求",
+      "chunk_index": 44,
+      "chunk_id": "1b0aa54643dcb9acfd5c"
+    }
+  },
+  {
+    "id": "c254944ef70c8c4d8859",
+    "text": "## 三、需求管理  \n客户需求应记录在客户台账中，注明提出人、时间和期望完成时间。  \n需求涉及合同范围变更的，按合同变更管理流程执行，不得直接承诺。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "三、需求管理",
+      "chunk_index": 45,
+      "chunk_id": "c254944ef70c8c4d8859"
+    }
+  },
+  {
+    "id": "ed1479ad710215775362",
+    "text": "## 四、投诉处理  \n客户投诉由受理人登记后转客户负责人，客户负责人应在 1 个工作日内给出初步答复，3 个工作日内给出处理方案。  \n涉及赔偿或退款的，需按合同和财务制度报批，受理人无权自行决定。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "四、投诉处理",
+      "chunk_index": 46,
+      "chunk_id": "ed1479ad710215775362"
+    }
+  },
+  {
+    "id": "5f5dc54892dc9111f7be",
+    "text": "## 五、信息保密  \n客户资料按机密级数据管理，不得发送给无关人员或外部机构。向客户披露公司内部信息需经部门负责人审批。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "五、信息保密",
+      "chunk_index": 47,
+      "chunk_id": "5f5dc54892dc9111f7be"
+    }
+  },
+  {
+    "id": "418b0e63835c00f9312a",
+    "text": "## 六、责任  \n因响应不及时或擅自承诺造成客户损失的，按员工手册处理。泄露客户资料的，按信息安全制度追责。",
+    "metadata": {
+      "title": "客户对接与服务规范",
+      "version": "v1.0",
+      "effective_date": "2026-05-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/customer_service.md",
+      "format": "md",
+      "source_hash": "309883b3f52a97df",
+      "h1": "客户对接与服务规范",
+      "h2": "六、责任",
+      "chunk_index": 48,
+      "chunk_id": "418b0e63835c00f9312a"
+    }
+  },
+  {
+    "id": "3d966624e4f7b613b26c",
+    "text": "# 数据分级与访问控制\n版本: v1.0\n生效日期: 2026-10-01\n可见范围: public",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "chunk_index": 49,
+      "chunk_id": "3d966624e4f7b613b26c"
+    }
+  },
+  {
+    "id": "12bfd49332a11c37b4dc",
+    "text": "## 一、适用对象  \n适用于公司所有业务数据的分级、标记和访问控制。分级原则与《信息安全与数据合规》一致，本文件细化执行规则。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "一、适用对象",
+      "chunk_index": 50,
+      "chunk_id": "12bfd49332a11c37b4dc"
+    }
+  },
+  {
+    "id": "b5345b79f3a987f3e812",
+    "text": "## 二、分级标准  \n- 公开级：可对外披露的信息，如公司介绍、公开产品说明。\n- 内部级：仅限公司内部使用的信息，如部门周报、内部流程。\n- 机密级：泄露会造成重大损失的信息，如客户身份证号、合同金额、未公开财务数据。  \n数据责任人负责本业务域的数据定级，记录在数据资产目录中。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "二、分级标准",
+      "chunk_index": 51,
+      "chunk_id": "b5345b79f3a987f3e812"
+    }
+  },
+  {
+    "id": "3588de3b420f4f7c8470",
+    "text": "## 三、访问控制  \n机密级数据按最小必要原则授权，仅向完成审批的人员开放。访问权限随岗位变动及时调整。  \n公开级和内部级数据的访问范围由部门负责人确定。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "三、访问控制",
+      "chunk_index": 52,
+      "chunk_id": "3588de3b420f4f7c8470"
+    }
+  },
+  {
+    "id": "37f53771b625dd9f41f7",
+    "text": "## 四、数据使用  \n机密级数据不得下载至个人设备，不得导出为本地文件用于非工作目的。确需导出的，需数据责任人审批并记录用途。  \n测试数据应使用脱敏数据，未经审批不得使用生产数据。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "四、数据使用",
+      "chunk_index": 53,
+      "chunk_id": "37f53771b625dd9f41f7"
+    }
+  },
+  {
+    "id": "dd0933c84d38cd8df9dd",
+    "text": "## 五、数据共享  \n向外部共享数据需经数据责任人和法务评审。涉及个人信息的，还应履行相应的告知和同意程序。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "五、数据共享",
+      "chunk_index": 54,
+      "chunk_id": "dd0933c84d38cd8df9dd"
+    }
+  },
+  {
+    "id": "f88f281dc73fe9e8a6f2",
+    "text": "## 六、违规处理  \n越权访问、私自导出或违规共享机密数据的，按信息安全事件上报流程处理，并按员工手册追责。",
+    "metadata": {
+      "title": "数据分级与访问控制",
+      "version": "v1.0",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/data_classification.md",
+      "format": "md",
+      "source_hash": "3570cb655c206ebd",
+      "h1": "数据分级与访问控制",
+      "h2": "六、违规处理",
+      "chunk_index": 55,
+      "chunk_id": "f88f281dc73fe9e8a6f2"
+    }
+  },
+  {
+    "id": "9204f582e60ab61a385f",
+    "text": "# 费用报销制度\n版本: v3.1\n生效日期: 2026-10-01\n可见范围: public",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "chunk_index": 56,
+      "chunk_id": "9204f582e60ab61a385f"
+    }
+  },
+  {
+    "id": "1fd0723e20c6aeac0359",
+    "text": "## 一、适用对象与范围  \n本制度适用于公司正式员工因公产生的费用报销。外包人员、实习生和顾问的费用按其合同约定或另行规定执行，不适用本制度。  \n可报销费用包括市内交通、工作餐、办公用品、客户招待四类。差旅期间的交通、住宿和补贴按《差旅管理制度》执行，不重复适用本制度的市内交通标准。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "一、适用对象与范围",
+      "chunk_index": 57,
+      "chunk_id": "1fd0723e20c6aeac0359"
+    }
+  },
+  {
+    "id": "7bdebaa288486ba63e6a",
+    "text": "## 二、报销标准  \n- 市内交通：单次不超过 80 元，需提供行程单或发票。\n- 工作餐：单次不超过 60 元，需提供发票。\n- 办公用品：单次不超过 300 元，需提供发票和采购清单。\n- 客户招待：单次不超过 500 元，需提前在 OA 备案，并注明客户单位和人数。  \n超标费用不予报销；确有特殊情况，需部门负责人书面审批并附说明，审批记录须与报销单一并提交。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "二、报销标准",
+      "chunk_index": 58,
+      "chunk_id": "7bdebaa288486ba63e6a"
+    }
+  },
+  {
+    "id": "f345f9408b5f5685dc4a",
+    "text": "## 三、报销流程  \n1. 在费用系统填写报销单，选择费用类别，逐项填写发生日期、金额和事由。\n2. 上传发票和材料。单笔超过 1000 元需附主管审批记录。\n3. 部门负责人对事由真实性进行确认。\n4. 财务在收到完整单据后 5 个工作日内完成审核。单据不完整的，财务退回并一次性列明缺项。\n5. 审核通过后，款项在下一个发薪日随工资发放。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "三、报销流程",
+      "chunk_index": 59,
+      "chunk_id": "f345f9408b5f5685dc4a"
+    }
+  },
+  {
+    "id": "1f4259c1e848113366a4",
+    "text": "## 四、提交时限  \n费用发生后 30 日内提交报销。跨年度费用需在当年 12 月 25 日前提交，逾期不再受理。  \n因长期出差等客观原因无法按期提交的，应由本人在到期前书面说明，经部门负责人确认后可延期一次，延期最长 15 日。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "四、提交时限",
+      "chunk_index": 60,
+      "chunk_id": "1f4259c1e848113366a4"
+    }
+  },
+  {
+    "id": "04653c17f2228c4631c3",
+    "text": "## 五、例外情形  \n- 发票遗失：需提供支付凭证和情况说明，经财务负责人审批后可按原标准报销。\n- 客户临时增加招待人数导致超标：需在报销单备注中说明，并由主管确认。\n- 紧急采购来不及事前审批：应在事后 2 个工作日内补办，并在报销单注明\"事后补批\"。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "五、例外情形",
+      "chunk_index": 61,
+      "chunk_id": "04653c17f2228c4631c3"
+    }
+  },
+  {
+    "id": "82df3d218f55dd18cdb2",
+    "text": "## 六、禁止事项与责任  \n不得报销与工作无关的支出。不得拆单规避审批额度，不得使用他人发票或虚构事由。  \n虚假报销一经查实，追回款项并按员工手册处理；情节严重或金额较大的，移交相关部门依法处理。",
+    "metadata": {
+      "title": "费用报销制度",
+      "version": "v3.1",
+      "effective_date": "2026-10-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement.md",
+      "format": "md",
+      "source_hash": "5eb865cfa9dbf96a",
+      "h1": "费用报销制度",
+      "h2": "六、禁止事项与责任",
+      "chunk_index": 62,
+      "chunk_id": "82df3d218f55dd18cdb2"
+    }
+  },
+  {
+    "id": "698f501f40c8e0ed8706",
+    "text": "# 费用报销制度（旧版）\n版本: v2.0\n生效日期: 2025-01-01\n可见范围: public  \n本文件为历史版本，仅用于查询旧制度，不作为现行报销依据。",
+    "metadata": {
+      "title": "费用报销制度（旧版）",
+      "version": "v2.0",
+      "effective_date": "2025-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement_old.md",
+      "format": "md",
+      "source_hash": "e3e317d6beece04e",
+      "h1": "费用报销制度（旧版）",
+      "chunk_index": 63,
+      "chunk_id": "698f501f40c8e0ed8706"
+    }
+  },
+  {
+    "id": "357e358675f8740fee6a",
+    "text": "## 旧标准  \n- 市内交通：单次不超过 60 元。\n- 工作餐：单次不超过 50 元。\n- 办公用品：单次不超过 200 元。",
+    "metadata": {
+      "title": "费用报销制度（旧版）",
+      "version": "v2.0",
+      "effective_date": "2025-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement_old.md",
+      "format": "md",
+      "source_hash": "e3e317d6beece04e",
+      "h1": "费用报销制度（旧版）",
+      "h2": "旧标准",
+      "chunk_index": 64,
+      "chunk_id": "357e358675f8740fee6a"
+    }
+  },
+  {
+    "id": "e21802b56256e1d5cabc",
+    "text": "## 旧流程  \n报销单需纸质签字后提交财务。财务审核时间为 7 个工作日。审核通过后 15 个工作日内转账。  \n自 2026-10-01 起，以上标准与流程由 v3.1 版本替代。",
+    "metadata": {
+      "title": "费用报销制度（旧版）",
+      "version": "v2.0",
+      "effective_date": "2025-01-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/expense_reimbursement_old.md",
+      "format": "md",
+      "source_hash": "e3e317d6beece04e",
+      "h1": "费用报销制度（旧版）",
+      "h2": "旧流程",
+      "chunk_index": 65,
+      "chunk_id": "e21802b56256e1d5cabc"
+    }
+  },
+  {
+    "id": "48b3adb29b80122b7c15",
+    "text": "# 信息安全与数据合规\n版本: v2.0\n生效日期: 2026-06-01\n可见范围: public",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "chunk_index": 66,
+      "chunk_id": "48b3adb29b80122b7c15"
+    }
+  },
+  {
+    "id": "2d251202c19e9834dcc7",
+    "text": "## 一、适用对象  \n适用于公司全体员工及以任何方式接触公司信息系统的人员。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "一、适用对象",
+      "chunk_index": 67,
+      "chunk_id": "2d251202c19e9834dcc7"
+    }
+  },
+  {
+    "id": "64949c619740171872cd",
+    "text": "## 二、数据分级  \n公司数据分为公开、内部、机密三级。客户身份证号、合同金额、未公开财务数据属于机密数据。  \n机密数据不得发送到个人邮箱、个人网盘或外部聊天工具。确需外发的，需数据责任人审批并加密。  \n内部分级标准的细化由数据责任人负责，IT 安全组提供技术支持。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "二、数据分级",
+      "chunk_index": 68,
+      "chunk_id": "64949c619740171872cd"
+    }
+  },
+  {
+    "id": "33b47cbbdd4c39b54176",
+    "text": "## 三、设备要求  \n办公电脑必须安装公司统一终端安全软件。禁止关闭补丁更新。移动设备接入公司邮箱需开启远程擦除。  \n个人设备接入公司网络需经 IT 登记，未登记设备不得访问内部业务系统。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "三、设备要求",
+      "chunk_index": 69,
+      "chunk_id": "33b47cbbdd4c39b54176"
+    }
+  },
+  {
+    "id": "d703803643b10471b308",
+    "text": "## 四、事件上报  \n发现账号异常、数据泄露或钓鱼邮件，应在 2 小时内报告 IT 安全组，并保留原始邮件或截图。  \n报告后应配合 IT 安全组进行初步处置，不得自行删除痕迹或与可疑方继续沟通。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "四、事件上报",
+      "chunk_index": 70,
+      "chunk_id": "d703803643b10471b308"
+    }
+  },
+  {
+    "id": "dd5fd066ad6ec59cd5c6",
+    "text": "## 五、事件分级与响应  \n- 一级事件：机密数据大规模外泄、核心系统不可用，立即启动应急响应并报告管理层。\n- 二级事件：单个账号被盗用、少量内部数据外发，由 IT 安全组在当日处置。\n- 三级事件：可疑邮件、异常登录尝试，记录并观察。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "五、事件分级与响应",
+      "chunk_index": 71,
+      "chunk_id": "dd5fd066ad6ec59cd5c6"
+    }
+  },
+  {
+    "id": "126721ee97775e8ca5cf",
+    "text": "## 六、违规处理  \n私自导出客户数据、绕过权限访问系统的，视为严重违规，按员工手册处理；造成损失的依法追责。",
+    "metadata": {
+      "title": "信息安全与数据合规",
+      "version": "v2.0",
+      "effective_date": "2026-06-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/information_security.md",
+      "format": "md",
+      "source_hash": "1361eda4772fa109",
+      "h1": "信息安全与数据合规",
+      "h2": "六、违规处理",
+      "chunk_index": 72,
+      "chunk_id": "126721ee97775e8ca5cf"
+    }
+  },
+  {
+    "id": "d00ea832cad564eaff3f",
+    "text": "# 发票与票据管理\n版本: v1.0\n生效日期: 2026-08-01\n可见范围: public",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "chunk_index": 73,
+      "chunk_id": "d00ea832cad564eaff3f"
+    }
+  },
+  {
+    "id": "31591e8c7a808680d9c6",
+    "text": "## 一、适用对象  \n适用于公司取得、开具和保管发票及相关票据的行为。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "一、适用对象",
+      "chunk_index": 74,
+      "chunk_id": "31591e8c7a808680d9c6"
+    }
+  },
+  {
+    "id": "87c674ec4e24da3909a7",
+    "text": "## 二、取得发票  \n取得发票应核对抬头、税号、金额和项目内容。抬头为公司全称，税号为财务部登记的统一社会信用代码。  \n发票内容应与实际业务一致。货物或服务的名称不得笼统开具为\"办公用品\"\"材料一批\"等无法核实内容的名称。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "二、取得发票",
+      "chunk_index": 75,
+      "chunk_id": "87c674ec4e24da3909a7"
+    }
+  },
+  {
+    "id": "aa8ba93b2731ff7d73e0",
+    "text": "## 三、开具发票  \n对外开具发票由财务部统一办理。业务部门需提交开票申请，注明客户名称、税号、金额和合同编号。  \n开票申请应在收款确认或合同约定节点后提交。特殊情况需提前开票的，由部门负责人和财务负责人共同审批。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "三、开具发票",
+      "chunk_index": 76,
+      "chunk_id": "aa8ba93b2731ff7d73e0"
+    }
+  },
+  {
+    "id": "ec9402eafeb39a6ed344",
+    "text": "## 四、票据保管  \n纸质发票由财务部按年度和类别装订保管，保存期限按档案管理制度执行。电子发票应保存原始文件，不得只保存截图。  \n作废发票应注明作废原因并连同存根一并归档，不得私自销毁。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "四、票据保管",
+      "chunk_index": 77,
+      "chunk_id": "ec9402eafeb39a6ed344"
+    }
+  },
+  {
+    "id": "f0c288cfe9f6544c964a",
+    "text": "## 五、异常情形  \n- 发票遗失：取得开票方盖章的复印件或电子原件，并经财务负责人确认后可作为报销依据。\n- 发票信息错误：退回开票方红冲后重新开具，不得自行涂改。\n- 疑似虚假发票：财务部有权暂缓受理并移交相关部门核实。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "五、异常情形",
+      "chunk_index": 78,
+      "chunk_id": "f0c288cfe9f6544c964a"
+    }
+  },
+  {
+    "id": "ac24a366c31c4e062623",
+    "text": "## 六、责任  \n虚开发票、购买发票或伪造票据的，按员工手册处理；造成损失的依法追责。",
+    "metadata": {
+      "title": "发票与票据管理",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/invoice_management.md",
+      "format": "md",
+      "source_hash": "ed15ae591c704a8b",
+      "h1": "发票与票据管理",
+      "h2": "六、责任",
+      "chunk_index": 79,
+      "chunk_id": "ac24a366c31c4e062623"
+    }
+  },
+  {
+    "id": "d7a0399900ced6149953",
+    "text": "# IT 账号与权限管理\n版本: v1.5\n生效日期: 2026-07-01\n可见范围: public",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "chunk_index": 80,
+      "chunk_id": "d7a0399900ced6149953"
+    }
+  },
+  {
+    "id": "266ceed15d5e8c9aa0a5",
+    "text": "## 一、适用对象  \n适用于公司全体员工的 IT 账号申请、权限变更和回收。系统账号包括办公账号、业务系统账号和邮箱账号。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "一、适用对象",
+      "chunk_index": 81,
+      "chunk_id": "266ceed15d5e8c9aa0a5"
+    }
+  },
+  {
+    "id": "041feca61cf51cd270bc",
+    "text": "## 二、账号申请  \n新员工账号由人力资源部在入职当日发起，IT 在 1 个工作日内开通基础权限。基础权限包括办公套件、邮箱和知识库访问权限。  \n新增系统权限需在 IT 服务台提交工单，说明系统名称、权限范围和业务理由。权限由系统数据责任人审批，IT 不得自行授权。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "二、账号申请",
+      "chunk_index": 82,
+      "chunk_id": "041feca61cf51cd270bc"
+    }
+  },
+  {
+    "id": "16de1ea8ba8ebf7543c2",
+    "text": "## 三、密码规则  \n密码长度不少于 12 位，包含大小写字母、数字和符号。连续输错 5 次锁定账号 30 分钟。  \n密码每 90 天更换一次，不得与前 3 次重复。禁止共享账号。  \n因系统限制无法设置 12 位密码的，应由系统数据责任人向 IT 备案，并采用其他补偿性安全措施。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "三、密码规则",
+      "chunk_index": 83,
+      "chunk_id": "16de1ea8ba8ebf7543c2"
+    }
+  },
+  {
+    "id": "3222a53f61d381bb2499",
+    "text": "## 四、权限变更与定期复核  \n员工岗位变动时，原岗位权限应在变动生效后 3 个工作日内回收，新岗位权限按第二节流程重新申请。  \nIT 每季度组织一次权限复核，系统数据责任人需确认本系统权限清单。未在规定时间内确认的，相关权限暂停使用。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "四、权限变更与定期复核",
+      "chunk_index": 84,
+      "chunk_id": "3222a53f61d381bb2499"
+    }
+  },
+  {
+    "id": "a8a374fb5d7866e2370c",
+    "text": "## 五、离职回收  \n员工离职当日，IT 冻结账号；离职手续完成后 3 个工作日内回收所有系统权限和邮箱 forwarding 规则。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "五、离职回收",
+      "chunk_index": 85,
+      "chunk_id": "a8a374fb5d7866e2370c"
+    }
+  },
+  {
+    "id": "a015a1261e96fdcd5287",
+    "text": "## 六、违规处理  \n共享账号、借用他人账号或绕过权限访问系统的，按信息安全制度处理；造成数据泄露的，依法追责。",
+    "metadata": {
+      "title": "IT 账号与权限管理",
+      "version": "v1.5",
+      "effective_date": "2026-07-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/it_access.md",
+      "format": "md",
+      "source_hash": "bda396dbfc8c1b2e",
+      "h1": "IT 账号与权限管理",
+      "h2": "六、违规处理",
+      "chunk_index": 86,
+      "chunk_id": "a015a1261e96fdcd5287"
+    }
+  },
+  {
+    "id": "4c243ad251bb0df5c492",
+    "text": "# 会议与决策管理\n版本: v1.0\n生效日期: 2026-04-15\n可见范围: public",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "chunk_index": 87,
+      "chunk_id": "4c243ad251bb0df5c492"
+    }
+  },
+  {
+    "id": "cbd5d0e5414a3f0ca3be",
+    "text": "## 一、适用对象  \n适用于公司各类正式会议，包括部门例会、项目评审会和管理层会议。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "一、适用对象",
+      "chunk_index": 88,
+      "chunk_id": "cbd5d0e5414a3f0ca3be"
+    }
+  },
+  {
+    "id": "0cda781413a71c90b0db",
+    "text": "## 二、会议发起  \n会议发起方应提前预约会议室并发送议程。议程应写明议题、预期产出和参会人。  \n涉及决策的会议，应在会前 1 个工作日发送背景材料。材料不完整的，参会人可要求延期。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "二、会议发起",
+      "chunk_index": 89,
+      "chunk_id": "0cda781413a71c90b0db"
+    }
+  },
+  {
+    "id": "5e709ac53b7f58925eb9",
+    "text": "## 三、会议纪律  \n重要会议需提前 10 分钟入会。会议期间不得处理与议题无关的事项。  \n因个人原因无法参会的，应提前半天说明，并指派代表或会后补充说明。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "三、会议纪律",
+      "chunk_index": 90,
+      "chunk_id": "5e709ac53b7f58925eb9"
+    }
+  },
+  {
+    "id": "8f58802b2b4a98305094",
+    "text": "## 四、纪要与决策  \n会议纪要由发起方在会后 1 个工作日内整理并发送，内容包括讨论要点、决策事项、责任人和完成时限。  \n决策事项应明确到人，不得使用\"相关部门\"\"尽快\"等模糊表述。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "四、纪要与决策",
+      "chunk_index": 91,
+      "chunk_id": "8f58802b2b4a98305094"
+    }
+  },
+  {
+    "id": "abb2ef8a7323334afd7a",
+    "text": "## 五、跟踪  \n责任人应在决策时限内反馈进展。逾期未完成的，应在例会上说明原因。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "五、跟踪",
+      "chunk_index": 92,
+      "chunk_id": "abb2ef8a7323334afd7a"
+    }
+  },
+  {
+    "id": "e2936977e02307f0d3f3",
+    "text": "## 六、责任  \n未按纪要执行且未说明原因的，按员工手册的工作纪律条款处理。",
+    "metadata": {
+      "title": "会议与决策管理",
+      "version": "v1.0",
+      "effective_date": "2026-04-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/meeting_management.md",
+      "format": "md",
+      "source_hash": "57c2eb2ccb9f4b17",
+      "h1": "会议与决策管理",
+      "h2": "六、责任",
+      "chunk_index": 93,
+      "chunk_id": "e2936977e02307f0d3f3"
+    }
+  },
+  {
+    "id": "cff5cbe73796eae7e658",
+    "text": "# 离职与工作交接\n版本: v1.2\n生效日期: 2026-04-01\n可见范围: hr  \n本文件仅限人力资源岗位及授权管理人员查看，禁止转发。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "chunk_index": 94,
+      "chunk_id": "cff5cbe73796eae7e658"
+    }
+  },
+  {
+    "id": "8c8ac08f70229b641ce1",
+    "text": "## 一、适用对象  \n适用于公司正式员工主动离职、协商解除和合同到期不续签的情形。试用期人员按较短通知期执行。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "一、适用对象",
+      "chunk_index": 95,
+      "chunk_id": "8c8ac08f70229b641ce1"
+    }
+  },
+  {
+    "id": "778d34dd000b612f7aa4",
+    "text": "## 二、离职申请  \n正式员工离职需提前 30 日提交书面申请，试用期提前 3 日。主管应在收到申请后 3 日内安排交接人。  \n人力资源部收到申请后应核对合同期限、竞业协议和未结事项，并在 2 个工作日内与员工确认最后工作日。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "二、离职申请",
+      "chunk_index": 96,
+      "chunk_id": "778d34dd000b612f7aa4"
+    }
+  },
+  {
+    "id": "e0a0ad0d37bff3e626a8",
+    "text": "## 三、交接内容  \n交接包括在办项目、账号权限、客户资料、合同原件和公司设备。清单需员工、交接人和主管三方签字。  \n在办项目应写明当前进度、下一步计划和风险点。客户资料应移交至部门共享目录，不得留存在个人设备。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "三、交接内容",
+      "chunk_index": 97,
+      "chunk_id": "e0a0ad0d37bff3e626a8"
+    }
+  },
+  {
+    "id": "5696405085030c43fc11",
+    "text": "## 四、结算  \n工资结算至最后工作日。未休年假按日工资折算。报销款在离职手续完成后随最后一个月工资发放。  \n公司设备在确认无损坏后办理归还，有损坏的按资产管理制度处理。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "四、结算",
+      "chunk_index": 98,
+      "chunk_id": "5696405085030c43fc11"
+    }
+  },
+  {
+    "id": "8f10ee3c45aff4178a30",
+    "text": "## 五、竞业限制  \n签署竞业限制协议的员工，离职后按协议约定履行义务。公司按月支付补偿金。  \n未签署协议的员工，仍应遵守保密义务，不得带走或使用公司机密数据。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "五、竞业限制",
+      "chunk_index": 99,
+      "chunk_id": "8f10ee3c45aff4178a30"
+    }
+  },
+  {
+    "id": "5aa8ac6fc8e71bfdfbee",
+    "text": "## 六、离职后事项  \n离职员工的账号按 IT 权限管理制度冻结和回收。人力资源部在最后工作日后 5 个工作日内出具离职证明。",
+    "metadata": {
+      "title": "离职与工作交接",
+      "version": "v1.2",
+      "effective_date": "2026-04-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/offboarding.md",
+      "format": "md",
+      "source_hash": "0b4405d30480c73f",
+      "h1": "离职与工作交接",
+      "h2": "六、离职后事项",
+      "chunk_index": 100,
+      "chunk_id": "5aa8ac6fc8e71bfdfbee"
+    }
+  },
+  {
+    "id": "5ce60d9538cf93260c9e",
+    "text": "# 采购与合同审批\n版本: v1.3\n生效日期: 2026-05-01\n可见范围: public",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "chunk_index": 101,
+      "chunk_id": "5ce60d9538cf93260c9e"
+    }
+  },
+  {
+    "id": "1379bd8dc6768af91d52",
+    "text": "## 一、适用对象  \n适用于公司各部门发生的采购活动及对外签订的合同。服务采购、物资采购和软件采购均适用。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "一、适用对象",
+      "chunk_index": 102,
+      "chunk_id": "1379bd8dc6768af91d52"
+    }
+  },
+  {
+    "id": "5e20d875a6eae3f68c94",
+    "text": "## 二、采购申请  \n单笔金额 5000 元以下由部门负责人审批；5000 元至 5 万元需财务部会签；超过 5 万元需分管领导审批。  \n采购申请需写明供应商、金额、用途和预算归属。禁止先采购后补申请。  \n涉及多个供应商比价的，应附比价记录。单一来源采购需说明原因并由部门负责人确认。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "二、采购申请",
+      "chunk_index": 103,
+      "chunk_id": "5e20d875a6eae3f68c94"
+    }
+  },
+  {
+    "id": "9e95fc458c35ae7a2b59",
+    "text": "## 三、合同评审  \n标准合同由法务在 3 个工作日内完成评审。非标准合同需法务和财务共同评审，时间不超过 5 个工作日。  \n合同金额超过 20 万元的，必须采用公司模板或经外聘律师审核。  \n评审意见应逐条记录并反馈给业务部门。未经评审的合同不得签署。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "三、合同评审",
+      "chunk_index": 104,
+      "chunk_id": "9e95fc458c35ae7a2b59"
+    }
+  },
+  {
+    "id": "5718efbf39163251aa70",
+    "text": "## 四、印章  \n合同盖章需在合同评审通过后办理。盖章申请需附终版合同和审批记录。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "四、印章",
+      "chunk_index": 105,
+      "chunk_id": "5718efbf39163251aa70"
+    }
+  },
+  {
+    "id": "5c97714851fae5dc32aa",
+    "text": "## 五、履约与归档  \n合同签署后，业务部门应跟踪履约节点，出现延期或变更时及时通知法务和财务。  \n合同原件由行政部统一归档，电子版同步上传至档案系统。归档要求在签署后 5 个工作日内完成。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "五、履约与归档",
+      "chunk_index": 106,
+      "chunk_id": "5c97714851fae5dc32aa"
+    }
+  },
+  {
+    "id": "f0054a87ff97340cb358",
+    "text": "## 六、例外与违规  \n因紧急业务需要先行签署的，需在签署后 2 个工作日内补齐评审记录，并由分管领导书面确认。  \n规避审批额度拆分采购的，按员工手册处理；造成公司损失的依法追责。",
+    "metadata": {
+      "title": "采购与合同审批",
+      "version": "v1.3",
+      "effective_date": "2026-05-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/procurement_contract.md",
+      "format": "md",
+      "source_hash": "e4460987df0005f4",
+      "h1": "采购与合同审批",
+      "h2": "六、例外与违规",
+      "chunk_index": 107,
+      "chunk_id": "f0054a87ff97340cb358"
+    }
+  },
+  {
+    "id": "698530aecde16b431d90",
+    "text": "# 项目管理规范\n版本: v1.0\n生效日期: 2026-06-15\n可见范围: public",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "chunk_index": 108,
+      "chunk_id": "698530aecde16b431d90"
+    }
+  },
+  {
+    "id": "eec02b54d1a907796a57",
+    "text": "## 一、适用对象  \n适用于公司内部立项的项目，包括产品迭代、客户交付和内部工具建设。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "一、适用对象",
+      "chunk_index": 109,
+      "chunk_id": "eec02b54d1a907796a57"
+    }
+  },
+  {
+    "id": "c9038aeff81e6a3dbdc5",
+    "text": "## 二、立项  \n项目立项需提交立项申请，说明目标、范围、里程碑、资源需求和预期收益。  \n预算在 5 万元以下的由部门负责人审批；超过 5 万元的按采购与合同审批中的额度层级执行。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "二、立项",
+      "chunk_index": 110,
+      "chunk_id": "c9038aeff81e6a3dbdc5"
+    }
+  },
+  {
+    "id": "c5e6482f899d0c6a3687",
+    "text": "## 三、里程碑管理  \n项目应拆分里程碑，每个里程碑应有明确的交付物和验收标准。项目负责人应在每周更新项目进度和风险清单。  \n里程碑延期超过 5 个工作日的，需书面说明原因并报原审批层级确认。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "三、里程碑管理",
+      "chunk_index": 111,
+      "chunk_id": "c5e6482f899d0c6a3687"
+    }
+  },
+  {
+    "id": "bc1034bf2d1b5f3f47d7",
+    "text": "## 四、变更管理  \n项目范围、预算或交付时间发生重大变更的，应提交变更申请并按原立项层级重新审批。  \n未经审批不得自行扩大范围或追加预算。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "四、变更管理",
+      "chunk_index": 112,
+      "chunk_id": "bc1034bf2d1b5f3f47d7"
+    }
+  },
+  {
+    "id": "41fd226f56b0b7bc7823",
+    "text": "## 五、结项  \n项目完成后，项目负责人应提交结项报告和验收材料。结项报告需对照立项目标说明达成情况。  \n项目资料应在结项后 5 个工作日内归档。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "五、结项",
+      "chunk_index": 113,
+      "chunk_id": "41fd226f56b0b7bc7823"
+    }
+  },
+  {
+    "id": "3551949b4d78b96093d2",
+    "text": "## 六、责任  \n未按流程立项或擅自变更的，部门负责人承担管理责任。因瞒报风险导致项目失败的，按员工手册处理。",
+    "metadata": {
+      "title": "项目管理规范",
+      "version": "v1.0",
+      "effective_date": "2026-06-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/project_management.md",
+      "format": "md",
+      "source_hash": "c6c39f1515bb0ac9",
+      "h1": "项目管理规范",
+      "h2": "六、责任",
+      "chunk_index": 114,
+      "chunk_id": "3551949b4d78b96093d2"
+    }
+  },
+  {
+    "id": "fccae36c071dba4f0fef",
+    "text": "# 远程办公与考勤规则\n版本: v2.1\n生效日期: 2026-09-01\n可见范围: public",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "chunk_index": 115,
+      "chunk_id": "fccae36c071dba4f0fef"
+    }
+  },
+  {
+    "id": "be73073c13639b337f64",
+    "text": "## 一、适用范围  \n正式员工可申请远程办公。外包人员和实习生不适用。  \n远程办公适用于居家或在公司办公场所以外的地点开展工作。因公外出拜访客户不属于远程办公，按外出登记处理。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "一、适用范围",
+      "chunk_index": 116,
+      "chunk_id": "be73073c13639b337f64"
+    }
+  },
+  {
+    "id": "2f2403a3ca835fb492e7",
+    "text": "## 二、申请  \n1. 在 OA 提交远程办公申请，写明起止日期、事由和联系方式。\n2. 直属主管 2 个工作日内审批；超过 5 个工作日的申请需部门负责人二次审批。\n3. 审批通过后，在办公软件状态中标注\"远程办公\"。  \n连续远程办公超过 20 个工作日的，需重新提交申请并说明理由。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "二、申请",
+      "chunk_index": 117,
+      "chunk_id": "2f2403a3ca835fb492e7"
+    }
+  },
+  {
+    "id": "1d1a36f963934d4bf08f",
+    "text": "## 三、考勤要求  \n远程办公期间 09:00—18:00 应保持在线。需要离岗超过 1 小时的，需提前告知主管。  \n重要会议需提前 10 分钟入会。因个人原因无法参会的，应提前半天说明。  \n远程办公期间不得同时从事与公司工作无关的兼职活动。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "三、考勤要求",
+      "chunk_index": 118,
+      "chunk_id": "1d1a36f963934d4bf08f"
+    }
+  },
+  {
+    "id": "6a7216d9ba43c8009dc6",
+    "text": "## 四、设备与安全  \n公司笔记本不得转借他人。远程访问内部系统必须通过公司 VPN。禁止在公共网络环境下下载客户数据。  \n使用个人设备查看公司信息的，应安装公司终端安全软件，并接受 IT 部门的合规检查。  \n设备遗失或疑似失窃的，应在发现后 1 小时内报告 IT 安全组。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "四、设备与安全",
+      "chunk_index": 119,
+      "chunk_id": "6a7216d9ba43c8009dc6"
+    }
+  },
+  {
+    "id": "f144a462220c7d31baf7",
+    "text": "## 五、协作与交付  \n远程办公期间应按团队约定的响应时限回复消息。涉及审批的流程不得因远程办公积压。  \n主管应按周确认远程办公人员的工作交付情况，并在 OA 中留痕。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "五、协作与交付",
+      "chunk_index": 120,
+      "chunk_id": "f144a462220c7d31baf7"
+    }
+  },
+  {
+    "id": "242a8ebcea5073cf5e69",
+    "text": "## 六、例外与违规  \n因家庭成员照护等特殊情况需要弹性工作时间的，可在申请中一并说明，由部门负责人审批。  \n未按要求在线且无法说明原因的，按考勤异常处理；连续多次发生的，按员工手册处理。",
+    "metadata": {
+      "title": "远程办公与考勤规则",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/remote_work_attendance.md",
+      "format": "md",
+      "source_hash": "76d98ae4772930a1",
+      "h1": "远程办公与考勤规则",
+      "h2": "六、例外与违规",
+      "chunk_index": 121,
+      "chunk_id": "242a8ebcea5073cf5e69"
+    }
+  },
+  {
+    "id": "0a1f14a648d90b91e9b5",
+    "text": "# 薪酬福利内部说明\n版本: v1.2\n生效日期: 2026-08-01\n可见范围: hr  \n本文件仅限人力资源岗位及授权管理人员查看，禁止转发。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "chunk_index": 122,
+      "chunk_id": "0a1f14a648d90b91e9b5"
+    }
+  },
+  {
+    "id": "98620815679b17bd47dd",
+    "text": "## 一、适用对象  \n适用于公司正式员工的薪酬调整和福利管理。具体薪酬数据按机密级管理。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "h2": "一、适用对象",
+      "chunk_index": 123,
+      "chunk_id": "98620815679b17bd47dd"
+    }
+  },
+  {
+    "id": "7afd10cf1d0cc7f9583c",
+    "text": "## 二、调薪  \n年度调薪以绩效结果为主要依据，结合市场薪酬分位和内部公平性确定。调薪方案由部门负责人发起，人力资源部复核，分管领导审批。  \n未经审批的口头承诺无效。  \n调薪结果由人力资源部在审批完成后 3 个工作日内反馈给员工本人，不向其他员工披露。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "h2": "二、调薪",
+      "chunk_index": 124,
+      "chunk_id": "7afd10cf1d0cc7f9583c"
+    }
+  },
+  {
+    "id": "63aa76af9d483c271c1c",
+    "text": "## 三、福利  \n正式员工享有年度体检、补充商业保险和节日福利。补充保险覆盖配偶和子女需员工自费追加。  \n年度体检由人力资源部统一安排，员工应在当年度内完成，逾期不补。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "h2": "三、福利",
+      "chunk_index": 125,
+      "chunk_id": "63aa76af9d483c271c1c"
+    }
+  },
+  {
+    "id": "29dfaf883682609a116c",
+    "text": "## 四、保密  \n薪酬数据按机密级管理。对外提供收入证明需人力资源部统一出具。  \n员工之间不得相互打听或传播具体薪酬数额。违反的按员工手册和信息安全制度处理。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "h2": "四、保密",
+      "chunk_index": 126,
+      "chunk_id": "29dfaf883682609a116c"
+    }
+  },
+  {
+    "id": "1009816c549dd94c98cc",
+    "text": "## 五、异常处理  \n员工对薪酬发放有异议的，应在发薪后 10 个工作日内向人力资源部提出，人力资源部在 5 个工作日内核实并答复。  \n发现薪酬数据外泄的，按信息安全事件上报流程处理。",
+    "metadata": {
+      "title": "薪酬福利内部说明",
+      "version": "v1.2",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/business/policies/salary_welfare.md",
+      "format": "md",
+      "source_hash": "b05d7c9e90b64c38",
+      "h1": "薪酬福利内部说明",
+      "h2": "五、异常处理",
+      "chunk_index": 127,
+      "chunk_id": "1009816c549dd94c98cc"
+    }
+  },
+  {
+    "id": "f490c35a19e37cddf60f",
+    "text": "# 印章与档案管理\n版本: v1.1\n生效日期: 2026-03-01\n可见范围: public",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "chunk_index": 128,
+      "chunk_id": "f490c35a19e37cddf60f"
+    }
+  },
+  {
+    "id": "e9ff0b9b35fa5659a621",
+    "text": "## 一、适用对象  \n适用于公司公章、合同章的使用和各类业务档案的归档管理。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "一、适用对象",
+      "chunk_index": 129,
+      "chunk_id": "e9ff0b9b35fa5659a621"
+    }
+  },
+  {
+    "id": "6459ab2a303d06ac8d74",
+    "text": "## 二、印章使用  \n公司公章、合同章由行政部保管。用章需提交申请，写明文件名称、份数和用途。  \n不得在空白纸、空白合同上盖章。紧急用章可先电话申请，但需在当日补交书面记录。  \n用章文件应与审批通过的版本一致。发现内容被改动的，行政部有权拒绝盖章并报告部门负责人。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "二、印章使用",
+      "chunk_index": 130,
+      "chunk_id": "6459ab2a303d06ac8d74"
+    }
+  },
+  {
+    "id": "615daa7d24f3c74515ee",
+    "text": "## 三、用章登记  \n每次用章需在登记簿记录文件名称、份数、用章人、时间和用途。登记簿按月归档，保存期限与纸质档案一致。  \n外带印章需经分管领导审批，并由两人同行。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "三、用章登记",
+      "chunk_index": 131,
+      "chunk_id": "615daa7d24f3c74515ee"
+    }
+  },
+  {
+    "id": "52dc1cdfa8375df1ef4f",
+    "text": "## 四、档案归档  \n合同、审批单和财务凭证按年度归档。纸质档案保存 10 年，电子档案保存 15 年。  \n归档文件应编制目录，注明年度、类别和保管期限。电子档案需同时保存可读格式和原始格式。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "四、档案归档",
+      "chunk_index": 132,
+      "chunk_id": "52dc1cdfa8375df1ef4f"
+    }
+  },
+  {
+    "id": "7b46fc53bd793808af0b",
+    "text": "## 五、借阅  \n借阅档案需部门负责人审批，借阅期不超过 5 个工作日。机密档案不得带离办公区。  \n逾期未归还的，行政部应催还；超过 10 个工作日未归还的，报告部门负责人。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "五、借阅",
+      "chunk_index": 133,
+      "chunk_id": "7b46fc53bd793808af0b"
+    }
+  },
+  {
+    "id": "a2bb3d9928dc6cc516ce",
+    "text": "## 六、违规处理  \n私自刻章、盗用印章或擅自销毁档案的，按员工手册处理；造成损失的依法追责。",
+    "metadata": {
+      "title": "印章与档案管理",
+      "version": "v1.1",
+      "effective_date": "2026-03-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/seal_archive.md",
+      "format": "md",
+      "source_hash": "91951a23a95045ea",
+      "h1": "印章与档案管理",
+      "h2": "六、违规处理",
+      "chunk_index": 134,
+      "chunk_id": "a2bb3d9928dc6cc516ce"
+    }
+  },
+  {
+    "id": "fb38f16af5496e1a768f",
+    "text": "# 信息安全事件响应\n版本: v1.1\n生效日期: 2026-11-01\n可见范围: public",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "chunk_index": 135,
+      "chunk_id": "fb38f16af5496e1a768f"
+    }
+  },
+  {
+    "id": "0c7ecccd3bcfa8596901",
+    "text": "## 一、适用对象  \n适用于公司发生的账号异常、数据泄露、恶意软件感染和钓鱼邮件等安全事件的处置。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "一、适用对象",
+      "chunk_index": 136,
+      "chunk_id": "0c7ecccd3bcfa8596901"
+    }
+  },
+  {
+    "id": "bed15aa97c60e9702493",
+    "text": "## 二、事件发现与上报  \n发现安全事件的人员应立即停止相关操作，保留原始证据，并在 2 小时内报告 IT 安全组。  \n报告内容包括发现时间、现象描述、涉及系统和已知影响范围。不确定是否属于事件的，也应先报告再核实。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "二、事件发现与上报",
+      "chunk_index": 137,
+      "chunk_id": "bed15aa97c60e9702493"
+    }
+  },
+  {
+    "id": "d14d0b0c5802d6652ee5",
+    "text": "## 三、处置流程  \n1. IT 安全组接报后进行初步判定，确定事件等级。\n2. 一级事件立即启动应急响应并报告管理层；二级事件当日处置；三级事件记录并观察。\n3. 处置过程中不得删除日志或原始邮件，不得与可疑方继续沟通。\n4. 事件处置完成后 3 个工作日内形成复盘报告。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "三、处置流程",
+      "chunk_index": 138,
+      "chunk_id": "d14d0b0c5802d6652ee5"
+    }
+  },
+  {
+    "id": "107535ea65498a0d9bff",
+    "text": "## 四、等级划分  \n- 一级：机密数据大规模外泄、核心系统不可用。\n- 二级：单个账号被盗用、少量内部数据外发。\n- 三级：可疑邮件、异常登录尝试。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "四、等级划分",
+      "chunk_index": 139,
+      "chunk_id": "107535ea65498a0d9bff"
+    }
+  },
+  {
+    "id": "0a1eca0d8057ea061df1",
+    "text": "## 五、外部通报  \n涉及个人信息或需向监管部门报告的事件，由法务和 IT 安全组共同评估，按法定要求执行，业务部门不得自行对外发布信息。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "五、外部通报",
+      "chunk_index": 140,
+      "chunk_id": "0a1eca0d8057ea061df1"
+    }
+  },
+  {
+    "id": "cb1865a00f2c357b3d76",
+    "text": "## 六、责任  \n迟报、瞒报或擅自处置导致损失扩大的，按员工手册处理。",
+    "metadata": {
+      "title": "信息安全事件响应",
+      "version": "v1.1",
+      "effective_date": "2026-11-01",
+      "acl": "public",
+      "source": "data/raw/business/policies/security_incident.md",
+      "format": "md",
+      "source_hash": "74ec9a4a4dea368e",
+      "h1": "信息安全事件响应",
+      "h2": "六、责任",
+      "chunk_index": 141,
+      "chunk_id": "cb1865a00f2c357b3d76"
+    }
+  },
+  {
+    "id": "c62bd5a6e301a4fb9d2c",
+    "text": "# 培训与学习管理\n版本: v1.0\n生效日期: 2026-03-15\n可见范围: public",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "chunk_index": 142,
+      "chunk_id": "c62bd5a6e301a4fb9d2c"
+    }
+  },
+  {
+    "id": "0e7d90291aa4431fbb8c",
+    "text": "## 一、适用对象  \n适用于公司组织的内部培训、外部培训和员工自主学习活动。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "一、适用对象",
+      "chunk_index": 143,
+      "chunk_id": "0e7d90291aa4431fbb8c"
+    }
+  },
+  {
+    "id": "b1492e2da36c7604805d",
+    "text": "## 二、培训申请  \n员工参加外部培训需提前在 OA 提交申请，说明培训名称、时间、费用和与工作的关联。  \n费用在 2000 元以下由部门负责人审批；2000 元至 1 万元需人力资源部会签；超过 1 万元需分管领导审批。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "二、培训申请",
+      "chunk_index": 144,
+      "chunk_id": "b1492e2da36c7604805d"
+    }
+  },
+  {
+    "id": "6df8f15796c926a80063",
+    "text": "## 三、培训服务期  \n公司承担培训费用超过 5000 元的，员工需按约定履行服务期。服务期长度按费用比例确定，最长不超过 2 年。  \n服务期内主动离职的，按未履行比例退还培训费用。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "三、培训服务期",
+      "chunk_index": 145,
+      "chunk_id": "6df8f15796c926a80063"
+    }
+  },
+  {
+    "id": "40fbfe44ee83b96b8723",
+    "text": "## 四、内部培训  \n内部培训由归口部门组织，培训材料应在结束后 3 个工作日内上传知识库。  \n讲师为员工的，可按公司规定申请授课补贴，具体标准由人力资源部另行发布。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "四、内部培训",
+      "chunk_index": 146,
+      "chunk_id": "40fbfe44ee83b96b8723"
+    }
+  },
+  {
+    "id": "d0664fe2f0df34ad35dc",
+    "text": "## 五、学习记录  \n员工应在每年底完成规定的必修课程。完成情况纳入年度绩效评估的参考项。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "五、学习记录",
+      "chunk_index": 147,
+      "chunk_id": "d0664fe2f0df34ad35dc"
+    }
+  },
+  {
+    "id": "d07580a80db07c0301ef",
+    "text": "## 六、例外与责任  \n因工作原因无法参加已批准培训、造成费用损失的，应在 2 个工作日内书面说明，由部门负责人确认后报人力资源部处理。  \n擅自缺席或伪造培训记录的，按员工手册处理。",
+    "metadata": {
+      "title": "培训与学习管理",
+      "version": "v1.0",
+      "effective_date": "2026-03-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/training_management.md",
+      "format": "md",
+      "source_hash": "f858c44641792f6c",
+      "h1": "培训与学习管理",
+      "h2": "六、例外与责任",
+      "chunk_index": 148,
+      "chunk_id": "d07580a80db07c0301ef"
+    }
+  },
+  {
+    "id": "4c777a786386d08f745d",
+    "text": "# 差旅管理制度\n版本: v1.4\n生效日期: 2026-08-15\n可见范围: public",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "chunk_index": 149,
+      "chunk_id": "4c777a786386d08f745d"
+    }
+  },
+  {
+    "id": "1b58d6627761f7b8a124",
+    "text": "## 一、适用对象  \n适用于公司正式员工因公出差。境外出差除适用本制度外，还需遵守公司出境管理相关规定。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "一、适用对象",
+      "chunk_index": 150,
+      "chunk_id": "1b58d6627761f7b8a124"
+    }
+  },
+  {
+    "id": "4a88d1f8ac759019e1bd",
+    "text": "## 二、出差审批  \n出差需在 OA 提交申请，写明目的地、事由、起止日期和预算。国内出差由直属主管审批，跨省超过 5 天需部门负责人审批。境外出差由分管领导审批。  \n未经审批擅自出差的，费用原则上不予报销。  \n行程发生重大变更的，应在变更后 1 个工作日内更新 OA 申请并重新确认审批。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "二、出差审批",
+      "chunk_index": 151,
+      "chunk_id": "4a88d1f8ac759019e1bd"
+    }
+  },
+  {
+    "id": "05f8f5775fd63872fbf1",
+    "text": "## 三、交通标准  \n- 高铁/动车：二等座，单程超过 6 小时可乘一等座。\n- 飞机：经济舱，提前 7 天预订。\n- 市内交通：按费用报销制度执行。  \n因航班或车次原因确实无法按标准预订的，需在报销时附情况说明和主管确认。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "三、交通标准",
+      "chunk_index": 152,
+      "chunk_id": "05f8f5775fd63872fbf1"
+    }
+  },
+  {
+    "id": "8cb839319d9f64b9b3c5",
+    "text": "## 四、住宿标准  \n一线城市每晚不超过 500 元，其他城市每晚不超过 350 元。同性别两人同行原则上合住。  \n一线城市指北京、上海、广州、深圳。其他城市按住宿地行政区域认定，不以出差审批中的目的地名称为准。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "四、住宿标准",
+      "chunk_index": 153,
+      "chunk_id": "8cb839319d9f64b9b3c5"
+    }
+  },
+  {
+    "id": "e430607ca9a4a55a0c85",
+    "text": "## 五、出差补贴  \n国内出差每天 80 元，境外出差每天 150 元。出差期间由客户或合作方承担餐费的，不再领取当日补贴。  \n补贴按实际出差自然日计算，往返当日计入出差天数。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "五、出差补贴",
+      "chunk_index": 154,
+      "chunk_id": "e430607ca9a4a55a0c85"
+    }
+  },
+  {
+    "id": "9610b158b783a75ba6cb",
+    "text": "## 六、报销与责任  \n出差结束后 10 个工作日内提交报销。缺审批单的，财务有权退回。  \n虚报住宿天数或重复领取餐费的，按费用报销制度的禁止事项处理。",
+    "metadata": {
+      "title": "差旅管理制度",
+      "version": "v1.4",
+      "effective_date": "2026-08-15",
+      "acl": "public",
+      "source": "data/raw/business/policies/travel_management.md",
+      "format": "md",
+      "source_hash": "983feeed74ad3042",
+      "h1": "差旅管理制度",
+      "h2": "六、报销与责任",
+      "chunk_index": 155,
+      "chunk_id": "9610b158b783a75ba6cb"
+    }
+  },
+  {
+    "id": "d08cc9a20a36b08d1b03",
+    "text": "# RAG 学习路线（原创整理）  \n版本: v1.0\n生效日期: 2026-12-01\n可见范围: public  \n说明：本文按知识模块整理 RAG 学习路线，并标注与本项目 RAG-SINGLE-AGENT-01 的对应关系。全部内容为原创概述，不引用任何课程的字幕、讲义或配套资料。",
+    "metadata": {
+      "title": "RAG 学习路线（原创整理）",
+      "version": "v1.0",
+      "effective_date": "2026-12-01",
+      "acl": "public",
+      "source": "data/raw/business/rag_learning_path.md",
+      "format": "md",
+      "source_hash": "7c44aed31526518b",
+      "h1": "RAG 学习路线（原创整理）",
+      "chunk_index": 156,
+      "chunk_id": "d08cc9a20a36b08d1b03"
+    }
+  },
+  {
+    "id": "f3d1975eb14ce28f3af5",
+    "text": "## 模块划分  \n| 序号 | 模块 | 主题 |\n|---:|---|---|\n| 1 | RAG 入门 | 什么是检索增强生成、适用场景、基本链路 |\n| 2 | RAG 核心 | 文档加载、分块、向量化、召回、生成 |\n| 3 | Embedding | 向量模型原理、本地与 API 方案对比、维度与相似度 |\n| 4 | 向量存储 | FAISS 索引结构、增量更新、混合检索 |\n| 5 | 数据预处理 | 多格式解析、结构化切分、元数据提取 |\n| 6 | 系统架构 | 分层设计、工具抽象、可观测性 |\n| 7 | 效果评估 | golden dataset、命中率、MRR、拒答率 |\n| 8 | 检索优化 | BM25 融合、重排序、查询改写 |\n| 9 | 检索增强 | 多跳检索、上下文压缩、引用溯源 |\n| 10 | 项目实战 | 端到端实现、迁移部署、开源合规 |",
+    "metadata": {
+      "title": "RAG 学习路线（原创整理）",
+      "version": "v1.0",
+      "effective_date": "2026-12-01",
+      "acl": "public",
+      "source": "data/raw/business/rag_learning_path.md",
+      "format": "md",
+      "source_hash": "7c44aed31526518b",
+      "h1": "RAG 学习路线（原创整理）",
+      "h2": "模块划分",
+      "chunk_index": 157,
+      "chunk_id": "f3d1975eb14ce28f3af5"
+    }
+  },
+  {
+    "id": "e1d0cf8c1f121b9e1d86",
+    "text": "## 与本项目对应  \n| 模块 | 项目实现 |\n|---|---|\n| 1–2 | `app/rag/chain.py`、`app/rag/loaders.py` |\n| 3 | `app/rag/embeddings.py`，本地 CPU + OpenAI 兼容双后端 |\n| 4 | `app/rag/vectorstore.py`，FAISS + BM25 混合检索 |\n| 5 | `app/rag/splitters.py`，Markdown 标题切分 + 中文标点递归切分 |\n| 6 | `app/agent/graph.py`、`app/tools/registry.py` |\n| 7 | `evals/evaluate.py`、`evals/evaluate_retrieval.py` |\n| 8 | `config/settings.yaml` 中的 `use_hybrid`、`bm25_weight`、`use_rerank` |\n| 9 | 来源提取从 `ToolMessage` 获取，多轮只取本轮新增消息 |\n| 10 | 双平台 bootstrap、相对路径、可重建产物、开源许可证 |",
+    "metadata": {
+      "title": "RAG 学习路线（原创整理）",
+      "version": "v1.0",
+      "effective_date": "2026-12-01",
+      "acl": "public",
+      "source": "data/raw/business/rag_learning_path.md",
+      "format": "md",
+      "source_hash": "7c44aed31526518b",
+      "h1": "RAG 学习路线（原创整理）",
+      "h2": "与本项目对应",
+      "chunk_index": 158,
+      "chunk_id": "e1d0cf8c1f121b9e1d86"
+    }
+  },
+  {
+    "id": "8859c46f284c3b085500",
+    "text": "## 使用方式  \n把本文当作复习提纲。每个模块对照项目里的对应文件，先读代码再回看主题。",
+    "metadata": {
+      "title": "RAG 学习路线（原创整理）",
+      "version": "v1.0",
+      "effective_date": "2026-12-01",
+      "acl": "public",
+      "source": "data/raw/business/rag_learning_path.md",
+      "format": "md",
+      "source_hash": "7c44aed31526518b",
+      "h1": "RAG 学习路线（原创整理）",
+      "h2": "使用方式",
+      "chunk_index": 159,
+      "chunk_id": "8859c46f284c3b085500"
+    }
+  },
+  {
+    "id": "9019c36e581fbb78aab6",
+    "text": "# 常见问题解答  \n版本: v1.3\n生效日期: 2026-10-15\n可见范围: public",
+    "metadata": {
+      "title": "常见问题解答",
+      "version": "v1.3",
+      "effective_date": "2026-10-15",
+      "acl": "public",
+      "source": "data/raw/demo/faq.md",
+      "format": "md",
+      "source_hash": "c13efec16326018b",
+      "h1": "常见问题解答",
+      "chunk_index": 160,
+      "chunk_id": "9019c36e581fbb78aab6"
+    }
+  },
+  {
+    "id": "e3e402b52708e229d62c",
+    "text": "## 账号与权限  \n**Q：忘记密码怎么办？**\nA：在登录页点击「忘记密码」，通过绑定手机验证后重置。连续输错 5 次会锁定账号 30 分钟。  \n**Q：如何申请系统权限？**\nA：在IT服务台提交工单，说明需要的系统、权限范围与业务理由，由数据责任人审批。",
+    "metadata": {
+      "title": "常见问题解答",
+      "version": "v1.3",
+      "effective_date": "2026-10-15",
+      "acl": "public",
+      "source": "data/raw/demo/faq.md",
+      "format": "md",
+      "source_hash": "c13efec16326018b",
+      "h1": "常见问题解答",
+      "h2": "账号与权限",
+      "chunk_index": 161,
+      "chunk_id": "e3e402b52708e229d62c"
+    }
+  },
+  {
+    "id": "48b89223c0fcec5718cd",
+    "text": "## 报销相关  \n**Q：报销多久能到账？**\nA：财务审核通过后，款项在下一个发薪日随工资发放。审核一般需要 5 个工作日。  \n**Q：发票丢失怎么办？**\nA：提供电子发票截图或商家开具的证明，并在报销单备注中说明原因。",
+    "metadata": {
+      "title": "常见问题解答",
+      "version": "v1.3",
+      "effective_date": "2026-10-15",
+      "acl": "public",
+      "source": "data/raw/demo/faq.md",
+      "format": "md",
+      "source_hash": "c13efec16326018b",
+      "h1": "常见问题解答",
+      "h2": "报销相关",
+      "chunk_index": 162,
+      "chunk_id": "48b89223c0fcec5718cd"
+    }
+  },
+  {
+    "id": "2dbe26ee70b88c295d59",
+    "text": "## 文档与知识库  \n**Q：制度文档如何更新？**\nA：文档负责人提交修订版并标注版本号与生效日期，知识库管理员在 1 个工作日内完成入库与旧版归档。  \n**Q：能否查询历史版本？**\nA：可以。历史版本保留在文档库的 archive 目录，但智能问答默认只使用现行版本。",
+    "metadata": {
+      "title": "常见问题解答",
+      "version": "v1.3",
+      "effective_date": "2026-10-15",
+      "acl": "public",
+      "source": "data/raw/demo/faq.md",
+      "format": "md",
+      "source_hash": "c13efec16326018b",
+      "h1": "常见问题解答",
+      "h2": "文档与知识库",
+      "chunk_index": 163,
+      "chunk_id": "2dbe26ee70b88c295d59"
+    }
+  },
+  {
+    "id": "2ca619fd4ef57cb2e2ee",
+    "text": "# 薪酬调整内部说明  \n版本: v1.0\n生效日期: 2026-08-01\n可见范围: hr",
+    "metadata": {
+      "title": "薪酬调整内部说明",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/demo/hr_policy.md",
+      "format": "md",
+      "source_hash": "dc1897d2161fff6b",
+      "h1": "薪酬调整内部说明",
+      "chunk_index": 164,
+      "chunk_id": "2ca619fd4ef57cb2e2ee"
+    }
+  },
+  {
+    "id": "ff38db82243fc4e017a6",
+    "text": "## 调整原则  \n年度薪酬调整以绩效结果为主要依据，结合市场薪酬分位与内部公平性综合确定。",
+    "metadata": {
+      "title": "薪酬调整内部说明",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/demo/hr_policy.md",
+      "format": "md",
+      "source_hash": "dc1897d2161fff6b",
+      "h1": "薪酬调整内部说明",
+      "h2": "调整原则",
+      "chunk_index": 165,
+      "chunk_id": "ff38db82243fc4e017a6"
+    }
+  },
+  {
+    "id": "933a15e75cbc4122d810",
+    "text": "## 审批链路  \n调薪方案由部门负责人发起，经人力资源部复核后提交分管领导审批。未经审批的任何口头承诺均无效。",
+    "metadata": {
+      "title": "薪酬调整内部说明",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/demo/hr_policy.md",
+      "format": "md",
+      "source_hash": "dc1897d2161fff6b",
+      "h1": "薪酬调整内部说明",
+      "h2": "审批链路",
+      "chunk_index": 166,
+      "chunk_id": "933a15e75cbc4122d810"
+    }
+  },
+  {
+    "id": "0902cdeb4630ac96ae6d",
+    "text": "## 保密要求  \n本文件内容仅限人力资源岗位及授权管理人员查看，禁止转发或用于对外沟通。",
+    "metadata": {
+      "title": "薪酬调整内部说明",
+      "version": "v1.0",
+      "effective_date": "2026-08-01",
+      "acl": "hr",
+      "source": "data/raw/demo/hr_policy.md",
+      "format": "md",
+      "source_hash": "dc1897d2161fff6b",
+      "h1": "薪酬调整内部说明",
+      "h2": "保密要求",
+      "chunk_index": 167,
+      "chunk_id": "0902cdeb4630ac96ae6d"
+    }
+  },
+  {
+    "id": "71e8eef05e84fe43bff5",
+    "text": "# 远程办公与报销制度  \n版本: v2.1\n生效日期: 2026-09-01\n可见范围: public",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "chunk_index": 168,
+      "chunk_id": "71e8eef05e84fe43bff5"
+    }
+  },
+  {
+    "id": "181a5fe9459902f994fb",
+    "text": "## 适用范围  \n本制度适用于全体正式员工。外包人员与实习生不适用，需按合同另行约定。",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "h2": "适用范围",
+      "chunk_index": 169,
+      "chunk_id": "181a5fe9459902f994fb"
+    }
+  },
+  {
+    "id": "fcd552876593ae6e44a0",
+    "text": "## 远程办公申请  \n1. 员工在OA系统提交「远程办公申请」，写明起止日期、事由与联系方式。\n2. 直属主管在 2 个工作日内审批；超过 5 个工作日的申请需部门负责人二次审批。\n3. 审批通过后，员工需在办公软件状态中标注「远程办公」。\n4. 远程办公期间应保持工作时间在线，重要会议需提前 10 分钟入会。",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "h2": "远程办公申请",
+      "chunk_index": 170,
+      "chunk_id": "fcd552876593ae6e44a0"
+    }
+  },
+  {
+    "id": "7bbe39b0e34466d0346f",
+    "text": "## 报销标准  \n| 项目 | 标准 | 所需材料 |\n|---|---|---|\n| 市内交通 | 每次不超过 80 元 | 行程单或发票 |\n| 餐费 | 每次不超过 60 元 | 发票 |\n| 办公用品 | 每次不超过 300 元 | 发票与采购清单 |",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "h2": "报销标准",
+      "chunk_index": 171,
+      "chunk_id": "7bbe39b0e34466d0346f"
+    }
+  },
+  {
+    "id": "0451e2bf819409bfc453",
+    "text": "## 报销流程  \n1. 在费用系统中填写报销单，选择对应项目类别。\n2. 上传发票与材料，单笔超过 1000 元需附主管审批记录。\n3. 财务在收到单据后 5 个工作日内完成审核。\n4. 审核通过后，款项在下一个发薪日随工资发放。",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "h2": "报销流程",
+      "chunk_index": 172,
+      "chunk_id": "0451e2bf819409bfc453"
+    }
+  },
+  {
+    "id": "b7ccfe3a0f33cde11a96",
+    "text": "## 违规处理  \n虚假报销一经查实，追回款项并按公司奖惩制度处理。",
+    "metadata": {
+      "title": "远程办公与报销制度",
+      "version": "v2.1",
+      "effective_date": "2026-09-01",
+      "acl": "public",
+      "source": "data/raw/demo/sop.md",
+      "format": "md",
+      "source_hash": "974643234870be78",
+      "h1": "远程办公与报销制度",
+      "h2": "违规处理",
+      "chunk_index": 173,
+      "chunk_id": "b7ccfe3a0f33cde11a96"
+    }
+  }
+]

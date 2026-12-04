@@ -1,0 +1,6 @@
+name: hello
+description: 向指定对象问好，用于验证 Skill 热插拔
+version: 1.0.0
+enabled: true
+entrypoint: implementation.py
+function: hello
