@@ -1,5 +1,4 @@
-# 单智能体 RAG 问答平台（LangChain + Skill + MCP）
-
+# 基于LangChain的单智能体RAG问答平台（支持Skill封装与MCP）
 一个**可投用、可维护、可迁移**的本地知识问答平台：基于 LangChain 1.5 / LangGraph 1.2，支持 Skill 目录热插拔与 MCP 标准协议接入，带出处引用、无依据拒答、增量索引与 SQLite 多轮会话。本地 Windows 与魔搭 Notebook 之间拷贝文件夹即可复跑。
 
 > 当前版本：v1.5.1（移除第三方素材，仅保留原创语料，开源就绪）
