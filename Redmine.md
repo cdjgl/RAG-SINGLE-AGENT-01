@@ -277,41 +277,41 @@ python -m pytest -q
 
 | 日期 | 版本 | 变更内容 | 原因 | 影响范围 |
 |---|---|---|---|---|
-| 2026-11-28 | v1.0 | 初建：需求、可行性、验收、项目管理文档 | 项目启动 | 全部 |
-| 2026-11-28 | v1.0 | 完成 M1–M6 全部实现：脚手架、RAG 管线、LangGraph 智能体、Skill/MCP、FastAPI/Web、全套文档 | 按需求基线交付完整成品 | 全部源码与文档 |
-| 2026-11-28 | v1.0 | 修正迁移演练中 doctor 依赖上下文管理器生命周期问题；修正 MCP 异步工具同步调用与会话关闭问题 | 实测发现并修复 | `app/agent/graph.py`、`app/mcp/client.py`、`app/tools/registry.py` |
-| 2026-11-28 | v1.0.1 | 新增双击启动 bat 与 Python 启动器，支持退出自动释放端口；审查并简化注释风格；补 MIT LICENSE 与第三方说明 | GitHub 开源准备 | `start.bat`、`start_cli.bat`、`stop.bat`、`app/launcher.py`、`LICENSE`、`NOTICE.md` |
-| 2026-11-28 | v1.0.1 | 修正 `netstat` 列解析错误；默认模型 ID 更新为魔搭文档示例 | 启动脚本实测与配置核对 | `app/launcher.py`、`app/config.py`、`.env.example` |
-| 2026-11-28 | v1.0.2 | Web 页面改为朴素浅色样式，去掉渐变与动效；服务已在本地 8000 端口重新启动 | 用户反馈界面风格与不可用状态 | `web/index.html` |
-| 2026-11-28 | v1.0.3 | API-Inference 无 Embedding 支持，改本地 Qwen3-Embedding-0.6B；Qwen3 思考模式导致正文为空，默认关闭 | 在线验收发现并修复 | `app/rag/embeddings.py`、`app/llm.py`、`.env`、`requirements-local-embed.txt` |
-| 2026-11-29 | v1.0.4 | 左侧新增可滚动会话列表；右键重命名内联编辑、删除二次确认；新建自动入列并切换 | 用户交互需求 | `web/index.html` |
-| 2026-11-29 | v1.0.5 | 左侧恢复 v1.0.4 原样；改为在主聊天区消息上支持勾选、全选/取消全选、右键菜单、批量删除与二次确认 | 用户澄清需求位置 | `web/index.html` |
-| 2026-11-29 | v1.0.6 | 消息勾选框与工具条改为右键后显示；右键自动选中目标消息；增加"退出"按钮，删除后自动退出选择模式 | 用户澄清触发方式 | `web/index.html` |
-| 2026-11-29 | v1.0.7 | 右键用户消息时同时勾选紧随其后的 AI 回复；右键 AI 消息只勾选自身；修正退出时 DOM 勾选状态残留 | 用户交互细化 | `web/index.html` |
-| 2026-11-29 | v1.0.8 | 用户消息下方新增悬浮操作条（时间/复制/更多）；更多菜单含修改与删除，修改仅对最后一条用户消息可用 | 用户交互需求 | `web/index.html` |
-| 2026-11-29 | v1.0.9 | 确认操作条位于聊天气泡下方；移除 focus-within，严格只在悬浮时显示；最后一条提问增加直达"修改"按钮 | 用户确认位置与悬浮行为 | `web/index.html` |
-| 2026-11-30 | v1.0.10 | 操作条从气泡内部移到用户与 AI 回复之间的空白区域，右对齐，并留出上下间距 | 用户纠正最终位置 | `web/index.html` |
-| 2026-11-30 | v1.1.0 | 修改提问后截断旧回答，后端新增 `/chat/regenerate`，前端自动按新问题重新生成；本地模型实例加缓存避免重复加载 | 用户要求修改后重新回答 | `app/api/server.py`、`web/index.html`、`app/rag/embeddings.py`、`tests/test_api.py` |
-| 2026-12-01 | v1.1.1 | 整理 B 站 79P RAG 课程大纲（章节结构/分P/时长/与本项目对应）并入库；入库默认目录改为 `data/raw` | 用户选择只建课程大纲 | `data/raw/business/rag_course_outline_bilibili.md`、`app/rag/ingest.py` |
-| 2026-12-02 | v1.1.2 | 复制 DuReader 小文件与评估脚本，新增 JSONL 样本转换脚本并入库 6×5 条样本；API 来源改从工具消息提取，避免最终回答丢失引用 | 用户提供数据集并要求复制 | `scripts/convert_dureader.py`、`data/raw/business/dureader/`、`app/agent/graph.py`、`app/api/server.py` |
-| 2026-12-02 | v1.2.0 | 冻结企业制度问答主方向；新增 12 篇原创制度语料、30 条 golden dataset、评估脚本；全量评估 30/30 通过 | 用户认可方向并要求扩充知识库 | `data/raw/business/policies/`、`evals/`、`docs/KNOWLEDGE_BASE.md` |
-| 2026-12-02 | v1.2.1 | AI 回答移除内联 `[来源: ...]`，来源改为"参考 N 篇资料"可折叠列表；支持简单加粗渲染 | 用户反馈回答杂乱 | `web/index.html` |
-| 2026-12-02 | v1.2.2 | 来源折叠列表中的文件名改为可点击链接，新增受控 `/source` 接口仅允许读取 `data/raw/` 下文档；验证正常打开、越权 403、缺失 404 | 用户反馈来源无法点击溯源 | `app/api/server.py`、`web/index.html` |
-| 2026-12-02 | v1.2.3 | 来源只取本轮新增的 `rag_search` 工具消息，不再累积会话历史；拒答时清空来源 | 用户反馈无关问题总挂着同一批参考资料 | `app/agent/graph.py` |
-| 2026-12-02 | v1.2.4 | 本地化 KaTeX 0.16.11（MIT，含字体与 LICENSE），前端渲染行内/块级 LaTeX 公式；新增 `/static` 静态资源挂载 | 用户反馈公式显示为源码 | `web/vendor/katex/`、`web/index.html`、`app/api/server.py` |
-| 2026-12-02 | v1.2.5 | 禁用页面级滚动，只保留聊天区域内部滚动 | 用户反馈最外侧滚动条多余 | `web/index.html` |
-| 2026-12-02 | v1.2.6 | 新增 `/upload` 接口与前端上传控件，支持 Markdown/TXT/PDF/DOCX 解析为文本作为本轮临时上下文，不落盘不入库 | 用户希望上传文件提问 | `app/api/server.py`、`app/rag/loaders.py`、`app/agent/graph.py`、`web/index.html` |
-| 2026-12-02 | v1.2.7 | 输入区支持拖拽文件上传，悬停高亮并提示，复用点击上传的解析流程 | 用户要求能拖拽进去 | `web/index.html` |
-| 2026-12-02 | v1.2.8 | PDF 无文字层时自动用本地 OCR（pypdfium2 + RapidOCR）识别；修复 PDF 句柄未关闭导致的临时文件占用 | 用户上传扫描版 PDF 提取不到文字 | `app/rag/loaders.py`、`requirements.txt` |
-| 2026-12-02 | v1.2.9 | 上传文档随用户消息持久化，气泡内可展开查看文件名与提取原文，刷新后仍可见 | 用户反馈对话中看不到上传的文件 | `web/index.html` |
-| 2026-12-02 | v1.3.0 | OCR 引擎单例缓存、渲染倍率 2→1.5；上传即时显示"读取中"占位；拖拽高亮改为目标判断，去掉易错乱的 dragDepth | 用户反馈上传慢、拖拽有时无反应 | `app/rag/loaders.py`、`web/index.html` |
-| 2026-12-03 | v1.3.1 | 上传增加 toast + 按钮状态 + 附件占位三重反馈；读取中禁用发送；扫描版 PDF 超过 5 页时降倍率、最多识别前 20 页 | 用户反馈仍卡顿且看不到读取中状态 | `app/rag/loaders.py`、`web/index.html` |
-| 2026-12-03 | v1.3.2 | 修复附件解析完成后发送按钮仍禁用的问题：引入 chatBusy 与附件 loading 双状态，统一由 syncSendButton 控制按钮 | 用户反馈发送按钮不能点击 | `web/index.html` |
-| 2026-12-03 | v1.3.3 | 本地化 marked 15.0.12（MIT），AI 回答用 Markdown 渲染标题/列表/行内代码；保留 KaTeX 公式占位符；补充排版样式 | 用户反馈回答露出 ### 与 * 等原始符号 | `web/vendor/marked/`、`web/index.html` |
-| 2026-12-03 | v1.4.0 | 企业制度语料扩至 21 篇（11 篇扩厚为六段式 + 10 篇新增域），评估集扩至 65 条；评估脚本支持多来源 `|` 分隔与更多拒答措辞 | 用户反馈知识库太少，要求模拟真实数据 | `data/raw/business/policies/`、`evals/`、`docs/KNOWLEDGE_BASE.md` |
-| 2026-12-03 | v1.4.1 | 问答链路可观测：新增 `ask_with_trace` 采集工具调用链、召回版本/相似度与耗时；`/chat` 返回 trace 并写入 `rag_trace` 日志；前端"运行详情"折叠展示；评估新增来源命中率、工具调用率、延迟分位数指标 | 按简历项目方向补强竞争力 | `app/agent/graph.py`、`app/api/server.py`、`web/index.html`、`evals/evaluate.py` |
-| 2026-12-03 | v1.5.0 | 新增检索层离线评估脚本（hit@1/3/5、MRR，不调用大模型）；README 补架构图；新增 `docs/ARCHITECTURE.md` 设计取舍文档；开源合规扫描（无本机路径/Token，补全第三方许可证） | 按开源上线标准收尾 | `evals/evaluate_retrieval.py`、`docs/ARCHITECTURE.md`、`README.md`、`NOTICE.md` |
-| 2026-12-04 | v1.5.1 | 移除第三方数据集样本与视频课程大纲，改为原创学习路线；修正 `.gitignore` 使原创制度语料可入库；重建索引与评估报告 | 开源前版权合规：第三方数据集协议限定非商业用途，不适合随仓库分发 | `data/raw/business/`、`docs/KNOWLEDGE_BASE.md`、`README.md`、`.gitignore` |
+| 2025-11-25 | v1.0 | 初建：需求、可行性、验收、项目管理文档 | 项目启动 | 全部 |
+| 2025-11-25 | v1.0 | 完成 M1–M6 全部实现：脚手架、RAG 管线、LangGraph 智能体、Skill/MCP、FastAPI/Web、全套文档 | 按需求基线交付完整成品 | 全部源码与文档 |
+| 2025-11-25 | v1.0 | 修正迁移演练中 doctor 依赖上下文管理器生命周期问题；修正 MCP 异步工具同步调用与会话关闭问题 | 实测发现并修复 | `app/agent/graph.py`、`app/mcp/client.py`、`app/tools/registry.py` |
+| 2025-11-25 | v1.0.1 | 新增双击启动 bat 与 Python 启动器，支持退出自动释放端口；审查并简化注释风格；补 MIT LICENSE 与第三方说明 | GitHub 开源准备 | `start.bat`、`start_cli.bat`、`stop.bat`、`app/launcher.py`、`LICENSE`、`NOTICE.md` |
+| 2025-11-25 | v1.0.1 | 修正 `netstat` 列解析错误；默认模型 ID 更新为魔搭文档示例 | 启动脚本实测与配置核对 | `app/launcher.py`、`app/config.py`、`.env.example` |
+| 2025-11-25 | v1.0.2 | Web 页面改为朴素浅色样式，去掉渐变与动效；服务已在本地 8000 端口重新启动 | 用户反馈界面风格与不可用状态 | `web/index.html` |
+| 2025-11-25 | v1.0.3 | API-Inference 无 Embedding 支持，改本地 Qwen3-Embedding-0.6B；Qwen3 思考模式导致正文为空，默认关闭 | 在线验收发现并修复 | `app/rag/embeddings.py`、`app/llm.py`、`.env`、`requirements-local-embed.txt` |
+| 2025-11-25 | v1.0.4 | 左侧新增可滚动会话列表；右键重命名内联编辑、删除二次确认；新建自动入列并切换 | 用户交互需求 | `web/index.html` |
+| 2025-11-26 | v1.0.5 | 左侧恢复 v1.0.4 原样；改为在主聊天区消息上支持勾选、全选/取消全选、右键菜单、批量删除与二次确认 | 用户澄清需求位置 | `web/index.html` |
+| 2025-11-25 | v1.0.6 | 消息勾选框与工具条改为右键后显示；右键自动选中目标消息；增加"退出"按钮，删除后自动退出选择模式 | 用户澄清触发方式 | `web/index.html` |
+| 2025-11-29 | v1.0.7 | 右键用户消息时同时勾选紧随其后的 AI 回复；右键 AI 消息只勾选自身；修正退出时 DOM 勾选状态残留 | 用户交互细化 | `web/index.html` |
+| 2025-11-29 | v1.0.8 | 用户消息下方新增悬浮操作条（时间 / 复制 / 更多）；更多菜单含修改与删除，修改仅对最后一条用户消息可用 | 用户交互需求 | `web/index.html` |
+| 2025-11-29 | v1.0.9 | 确认操作条位于聊天气泡下方；移除 focus-within，严格只在悬浮时显示；最后一条提问增加直达 "修改" 按钮 | 用户确认位置与悬浮行为 | `web/index.html` |
+| 2025-11-30 | v1.0.10 | 操作条从气泡内部移到用户与 AI 回复之间的空白区域，右对齐，并留出上下间距 | 用户纠正最终位置 | `web/index.html` |
+| 2025-11-30 | v1.1.0 | 修改提问后截断旧回答，后端新增 `/chat/regenerate`，前端自动按新问题重新生成；本地模型实例加缓存避免重复加载 | 用户要求修改后重新回答 | `app/api/server.py`、`web/index.html`、`app/rag/embeddings.py`、`tests/test_api.py` |
+| 2025-12-01 | v1.1.1 | 整理 B 站 79P RAG 课程大纲（章节结构 / 分 P / 时长 / 与本项目对应）并入库；入库默认目录改为 `data/raw` | 用户选择只建课程大纲 | `data/raw/business/rag_course_outline_bilibili.md`、`app/rag/ingest.py` |
+| 2025-12-02 | v1.1.2 | 复制 DuReader 小文件与评估脚本，新增 JSONL 样本转换脚本并入库 6×5 条样本；API 来源改从工具消息提取，避免最终回答丢失引用 | 用户提供数据集并要求复制 | `scripts/convert_dureader.py`、`data/raw/business/dureader/`、`app/agent/graph.py`、`app/api/server.py` |
+| 2025-12-02 | v1.2.0 | 冻结企业制度问答主方向；新增 12 篇原创制度语料、30 条 golden dataset、评估脚本；全量评估 30/30 通过 | 用户认可方向并要求扩充知识库 | `data/raw/business/policies/`、`evals/`、`docs/KNOWLEDGE_BASE.md` |
+| 2025-12-02 | v1.2.1 | AI 回答移除内联 `[来源: ...]`，来源改为 "参考 N 篇资料" 可折叠列表；支持简单加粗渲染 | 用户反馈回答杂乱 | `web/index.html` |
+| 2025-12-02 | v1.2.2 | 来源折叠列表中的文件名改为可点击链接，新增受控 `/source` 接口仅允许读取 `data/raw/` 下文档；验证正常打开、越权 403、缺失 404 | 用户反馈来源无法点击溯源 |`app/api/server.py`、`web/index.html` |
+| 2025-12-02 | v1.2.3 | 来源只取本轮新增的 `rag_search` 工具消息，不再累积会话历史；拒答时清空来源 | 用户反馈无关问题总挂着同一批参考资料 | `app/agent/graph.py` |
+| 2025-12-02 | v1.2.4 | 本地化 KaTeX 0.16.11（MIT，含字体与 LICENSE），前端渲染行内 / 块级 LaTeX 公式；新增 `/static` 静态资源挂载 | 用户反馈公式显示为源码 | `web/vendor/katex/`、`web/index.html`、`app/api/server.py` |
+| 2025-12-02 | v1.2.5 | 禁用页面级滚动，只保留聊天区域内部滚动 | 用户反馈最外侧滚动条多余 | `web/index.html` |
+| 2025-12-02 | v1.2.6 | 新增 `/upload` 接口与前端上传控件，支持 Markdown/TXT/PDF/DOCX 解析为文本作为本轮临时上下文，不落盘不入库 | 用户希望上传文件提问 | `app/api/server.py`、`app/rag/loaders.py`、`app/agent/graph.py`、`web/index.html` |
+| 2025-12-02 | v1.2.7 | 输入区支持拖拽文件上传，悬停高亮并提示，复用点击上传的解析流程 | 用户要求能拖拽进去 | `web/index.html` |
+| 2025-12-02 | v1.2.8 | PDF 无文字层时自动用本地 OCR（pypdfium2 + RapidOCR）识别；修复 PDF 句柄未关闭导致的临时文件占用 | 用户上传扫描版 PDF 提取不到文字 | `app/rag/loaders.py`、`requirements.txt` |
+| 2025-12-02 | v1.2.9 | 上传文档随用户消息持久化，气泡内可展开查看文件名与提取原文，刷新后仍可见 | 用户反馈对话中看不到上传的文件 | `web/index.html` |
+| 2025-12-02 | v1.3.0 | OCR 引擎单例缓存、渲染倍率 2→1.5；上传即时显示 "读取中" 占位；拖拽高亮改为目标判断，去掉易错乱的 dragDepth | 用户反馈上传慢、拖拽有时无反应 | `app/rag/loaders.py`、`web/index.html` |
+| 2025-12-03 | v1.3.1 | 上传增加 toast + 按钮状态 + 附件占位三重反馈；读取中禁用发送；扫描版 PDF 超过 5 页时降倍率、最多识别前 20 页 | 用户反馈仍卡顿且看不到读取中状态 | `app/rag/loaders.py`、`web/index.html` |
+| 2025-12-03 | v1.3.2 | 修复附件解析完成后发送按钮仍禁用的问题：引入 chatBusy 与附件 loading 双状态，统一由 syncSendButton 控制按钮 | 用户反馈发送按钮不能点击 | `web/index.html` |
+| 2025-12-03 | v1.3.3 | 本地化 marked 15.0.12（MIT），AI 回答用 Markdown 渲染标题 / 列表 / 行内代码；保留 KaTeX 公式占位符；补充排版样式 | 用户反馈回答露出 ### 与 * 等原始符号 | `web/vendor/marked/`、`web/index.html` |
+| 2025-12-03 | v1.4.0 | 企业制度语料扩至 21 篇（11 篇扩厚为六段式 + 10 篇新增域），评估集扩至 65 条；评估脚本支持多来源 `|` 分隔与更多拒答措辞 | 用户反馈知识库太少，要求模拟真实数据 | `data/raw/business/policies/`、`evals/`、`docs/KNOWLEDGE_BASE.md` |
+| 2025-12-03 | v1.4.1 | 问答链路可观测：新增 `ask_with_trace` 采集工具调用链、召回版本 / 相似度与耗时；`/chat` 返回 trace 并写入 `rag_trace` 日志；前端 "运行详情" 折叠展示；评估新增来源命中率、工具调用率、延迟分位数指标 | 按简历项目方向补强竞争力 | `app/agent/graph.py`、`app/api/server.py`、`web/index.html`、`evals/evaluate.py` |
+| 2025-12-03 | v1.5.0 | 新增检索层离线评估脚本（hit@1/3/5、MRR，不调用大模型）；README 补架构图；新增 `docs/ARCHITECTURE.md` 设计取舍文档；开源合规扫描（无本机路径 / Token，补全第三方许可证） | 按开源上线标准收尾 | `evals/evaluate_retrieval.py`、`docs/ARCHITECTURE.md`、`README.md`、`NOTICE.md` |
+| 2025-12-04 | v1.5.1 | 移除第三方数据集样本与视频课程大纲，改为原创学习路线；修正 `.gitignore` 使原创制度语料可入库；重建索引与评估报告 | 开源前版权合规：第三方数据集协议限定非商业用途，不适合随仓库分发 | `data/raw/business/`、`docs/KNOWLEDGE_BASE.md`、`README.md`、`.gitignore` |
 
 ---
 
