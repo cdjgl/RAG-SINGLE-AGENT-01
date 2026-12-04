@@ -1,0 +1,26 @@
+# 非敏感配置默认值。
+# 优先级：代码默认值 < config/settings.yaml < .env / 系统环境变量。
+# 修改后无需改源码；密钥类配置只放 .env。
+
+temperature: 0.1
+max_tokens: 2048
+
+chunk_size: 800
+chunk_overlap: 120
+
+retrieval_k: 6
+similarity_threshold: 0.30
+use_hybrid: true
+bm25_weight: 0.35
+use_rerank: false
+
+session_id: default
+agent_recursion_limit: 12
+max_tool_output_chars: 4000
+
+enable_skills: true
+enable_mcp: true
+mcp_config: config/mcp_servers.yaml
+
+log_level: INFO
+log_file: data/logs/rag.log

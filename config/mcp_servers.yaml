@@ -1,0 +1,22 @@
+# MCP Server 清单。
+# 支持的 transport：stdio（本地子进程）、http / sse（远程服务）。
+# 路径支持 ${PROJECT_ROOT} 占位符，由 app/mcp/client.py 在运行时解析为项目根绝对路径。
+# 安全提示：stdio 适合本地 CLI；Web 服务场景建议改用 http/sse（见 docs/MCP.md）。
+
+servers:
+  example:
+    enabled: true
+    transport: stdio
+    command: python
+    args:
+      - "${PROJECT_ROOT}/mcp_servers/example_stdio_server.py"
+    description: 内置示例 MCP 服务，提供文本统计与回显工具
+
+  # 远程 HTTP/SSE 示例（默认关闭；按需填写地址与请求头）
+  # remote_demo:
+  #   enabled: false
+  #   transport: http
+  #   url: http://127.0.0.1:8000/mcp
+  #   headers:
+  #     Authorization: Bearer YOUR_TOKEN
+  #   description: 示例远程 MCP 服务
