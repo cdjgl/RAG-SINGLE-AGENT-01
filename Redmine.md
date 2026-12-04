@@ -1,5 +1,3 @@
-
-```markdown
 # Redmine 项目管理与技术档案
 
 > 本文件是项目的"活文档"，承担 Redmine 中"项目概览 + 需求池 + Issue 看板 + 里程碑 + 风险 + 变更记录"的角色。每次开发或验收后必须更新，禁止只改代码不改本文件。
@@ -22,7 +20,7 @@
 交付一个**可直接投用、可维护、可迁移**的单智能体 RAG 问答平台，而不是演示原型。它必须：
 
 1. 对真实文档给出**带出处**的答案，无依据时拒答；
-2. 支持通过 **Skill 目录** 和 **MCP Server** 扩展智能体能力；
+2. 支持通过 **Skill 目录**和 **MCP Server** 扩展智能体能力；
 3. 在本地 Windows 与魔搭 Notebook 之间**拷贝即可复跑**；
 4. 具备完整的工程文档、自动化测试与验收记录。
 
@@ -258,7 +256,7 @@ python -m pytest -q
 | 2025-11-28 | E1 本地 Windows | AC-05/06/07/08 | 条件通过 | Fake 模型验证拒答、来源、多轮、工具调用；真实 API 待用户填 Key | 逻辑已实现，待在线验收 |
 | 2025-11-28 | E1 本地 Windows | AC-09/10 扩展 | 通过 | `/tools` 列出 6 个工具：2 内置 + 2 Skill + 2 MCP；MCP 工具实际调用成功 | stdio 示例服务 |
 | 2025-11-28 | E1 本地 Windows | AC-11 API/Web | 通过 | `pytest tests/test_api.py` → `/healthz`、`/tools`、`/chat`、首页均正常 | 22 项全绿含 API |
-| 2025-11-28 | E1 换目录复制 | AC-12 迁移演练 | 通过 | 复制到 `_migration_test`，删除 `.venv` 后 `bootstrap.ps1` → doctor 全绿 → `pytest -q tests` 22 passed | 临时目录已清理 |
+| 2025-11-28 | E2 换目录复制 | AC-12 迁移演练 | 通过 | 复制到 `_migration_test`，删除 `.venv` 后 `bootstrap.ps1` → doctor 全绿 → `pytest -q tests` 22 passed | 临时目录已清理 |
 | 2025-11-28 | E4 离线无 Key | AC-01/02/04/12 | 通过 | doctor 仅 WARN Key 未配置；pytest 全绿 | 符合离线设计 |
 | 2025-11-28 | E1 本地 Windows | 双击启动与端口清理 | 通过 | `start.bat` 启动后 `/healthz` 返回 ok；`stop.bat` 结束占用 8000 端口的进程并释放；22 项测试仍全绿 | v1.0.1 |
 | 2025-11-28 | E1 + 魔搭 API | AC-05/06/07 在线问答 | 通过 | `doctor --online` 通过；真实向量重建索引；`/chat` 返回「报销审核一般需要 5 个工作日」并标注 `sop.md` 与 `faq.md`；22 项测试全绿 | v1.0.3 |
@@ -332,5 +330,3 @@ python -m pytest -q
 2. 需求变更必须走 `REQUIREMENTS.md` 第 10 节的变更控制流程。
 3. 验收不通过不得将里程碑标记为 Done；阻塞项写入第 10 节。
 4. 迁移或换电脑后，把新环境的验收记录追加到第 8 节。
-```
-
