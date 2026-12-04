@@ -1,4 +1,4 @@
-# RAG 平台依赖锁定（2026-11-28）
+# RAG 平台依赖锁定（2025-11-28）
 # 关键兼容边界：langchain-mcp-adapters 0.3.2 要求 mcp<2.0.0，因此禁止把 mcp 升级到 2.x。
 # 安装后请执行 pip freeze > requirements.lock.txt 生成实际锁定文件。
 
