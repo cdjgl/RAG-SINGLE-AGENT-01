@@ -183,14 +183,6 @@ python -m uvicorn app.api.server:app --host 0.0.0.0 --port 8000
 
 1. 把 `.md` / `.markdown` / `.txt` / `.pdf` / `.docx` 文件放到 `data/raw/business/`；
 2. 建议文档开头写元信息，便于版本过滤和来源标注：
-
-```markdown
-# 文档标题
-版本: v1.0
-生效日期: 2026-11-30
-可见范围: public
-```
-
 3. 重建索引：
 
 ```powershell
@@ -243,6 +235,5 @@ python -m uvicorn app.api.server:app --host 0.0.0.0 --port 8000
 - [x] M3 LangGraph 单智能体与 CLI
 - [x] M4 Skill 与 MCP 扩展
 - [x] M5 FastAPI 与 Web 聊天界面
-- [ ] M6 文档补齐、离线测试与迁移演练（文档已完成，迁移演练进行中）
 
 详细进度与阻塞项见 `Redmine.md`。
