@@ -80,13 +80,13 @@
 
 | 里程碑 | 名称 | 交付物 | 退出条件 | 计划状态 |
 |---|---|---|---|---|
-| M0 | 需求与可行性 | REQUIREMENTS / FEASIBILITY / ACCEPTANCE / 本文件 | 需求基线冻结、验收项定义完成 | Done (2026-11-28) |
-| M1 | 可迁移脚手架 | 依赖锁定、配置/路径层、bootstrap/doctor、README | AC-01、AC-02、AC-14 通过 | Done (2026-11-28) |
-| M2 | RAG 核心 | loaders/splitters/embeddings/vectorstore/chain/ingest | AC-03、AC-04、AC-05、AC-06 通过 | Done (2026-11-28) |
-| M3 | 单智能体 | LangGraph Agent、SQLite 记忆、CLI、流式 | AC-07、AC-08 通过 | Done (2026-11-28) |
-| M4 | 扩展体系 | SkillRegistry、示例 Skill、MCP Client、示例 Server、ToolRegistry | AC-09、AC-10 通过 | Done (2026-11-28) |
-| M5 | 服务与界面 | FastAPI、Web 页、启动脚本、埋点 | AC-11 通过 | Done (2026-11-28) |
-| M6 | 收尾与迁移 | 全部文档、pytest 全量、迁移演练 | AC-12、AC-13 + 全量回归通过 | Done (2026-11-28) |
+| M0 | 需求与可行性 | REQUIREMENTS / FEASIBILITY / ACCEPTANCE / 本文件 | 需求基线冻结、验收项定义完成 | Done (2025-11-25) |
+| M1 | 可迁移脚手架 | 依赖锁定、配置/路径层、bootstrap/doctor、README | AC-01、AC-02、AC-14 通过 | Done (2025-11-25) |
+| M2 | RAG 核心 | loaders/splitters/embeddings/vectorstore/chain/ingest | AC-03、AC-04、AC-05、AC-06 通过 | Done (2025-11-25) |
+| M3 | 单智能体 | LangGraph Agent、SQLite 记忆、CLI、流式 | AC-07、AC-08 通过 | Done (2025-11-25) |
+| M4 | 扩展体系 | SkillRegistry、示例 Skill、MCP Client、示例 Server、ToolRegistry | AC-09、AC-10 通过 | Done (2025-11-25) |
+| M5 | 服务与界面 | FastAPI、Web 页、启动脚本、埋点 | AC-11 通过 | Done (2025-11-25) |
+| M6 | 收尾与迁移 | 全部文档、pytest 全量、迁移演练 | AC-12、AC-13 + 全量回归通过 | Done (2025-11-25) |
 
 ---
 
